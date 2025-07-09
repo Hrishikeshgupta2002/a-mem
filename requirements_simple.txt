@@ -1,0 +1,18 @@
+# Core LangChain and Google AI
+langchain>=0.1.0
+langchain-google-genai>=0.0.6
+google-generativeai>=0.3.2
+
+# Vector Database
+chromadb>=0.4.22
+
+# Data Processing
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+numpy>=1.24.0
+
+# PDF Processing
+PyPDF2>=3.0.0
+
+# Text Processing
+langchain-text-splitters>=0.0.1 
