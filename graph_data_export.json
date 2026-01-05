@@ -1,0 +1,3113 @@
+{
+  "nodes": [
+    {
+      "id": "node_d63b",
+      "type": "user_state",
+      "label": "NexaFlow",
+      "summary": "project_name: NexaFlow",
+      "created_at": "2026-01-03T11:57:29.104456Z",
+      "confidence": 1.0,
+      "importance": 0.8,
+      "active": true,
+      "metadata": {
+        "category": "identifier",
+        "key": "project_name",
+        "source": "explicit_user_statement",
+        "user_id": "founder_C_c3191318"
+      }
+    },
+    {
+      "id": "node_7fc4",
+      "type": "user_state",
+      "label": "CEO",
+      "summary": "occupation: CEO",
+      "created_at": "2026-01-03T11:57:29.104465Z",
+      "confidence": 1.0,
+      "importance": 0.7,
+      "active": true,
+      "metadata": {
+        "category": "profile_fact",
+        "key": "occupation",
+        "source": "explicit_user_statement",
+        "user_id": "founder_C_c3191318"
+      }
+    },
+    {
+      "id": "node_93d7",
+      "type": "user_state",
+      "label": "Austin, Texas",
+      "summary": "location: Austin, Texas",
+      "created_at": "2026-01-03T11:57:29.104491Z",
+      "confidence": 1.0,
+      "importance": 0.7,
+      "active": true,
+      "metadata": {
+        "category": "profile_fact",
+        "key": "location",
+        "source": "explicit_user_statement",
+        "user_id": "founder_B_276353a1"
+      }
+    },
+    {
+      "id": "node_6283",
+      "type": "user_state",
+      "label": "fintech blockchain",
+      "summary": "expertise: fintech blockchain",
+      "created_at": "2026-01-03T11:57:29.104494Z",
+      "confidence": 1.0,
+      "importance": 0.7,
+      "active": true,
+      "metadata": {
+        "category": "profile_fact",
+        "key": "expertise",
+        "source": "explicit_user_statement",
+        "user_id": "founder_B_276353a1"
+      }
+    },
+    {
+      "id": "node_3fa7",
+      "type": "user_state",
+      "label": "on-premise only",
+      "summary": "Constraint: on-premise only",
+      "created_at": "2026-01-03T11:57:29.104513Z",
+      "confidence": 1.0,
+      "importance": 0.9,
+      "active": true,
+      "metadata": {
+        "category": "constraint",
+        "source": "explicit_user_statement",
+        "user_id": "founder_A_12a6d17b"
+      }
+    },
+    {
+      "id": "node_7056",
+      "type": "user_state",
+      "label": "no cloud",
+      "summary": "Constraint: no cloud",
+      "created_at": "2026-01-03T11:57:29.104516Z",
+      "confidence": 1.0,
+      "importance": 0.9,
+      "active": true,
+      "metadata": {
+        "category": "constraint",
+        "source": "explicit_user_statement",
+        "user_id": "founder_A_12a6d17b"
+      }
+    },
+    {
+      "id": "node_c03b",
+      "type": "user_state",
+      "label": "no external funding",
+      "summary": "Constraint: no external funding",
+      "created_at": "2026-01-03T11:57:29.104518Z",
+      "confidence": 1.0,
+      "importance": 0.9,
+      "active": true,
+      "metadata": {
+        "category": "constraint",
+        "source": "explicit_user_statement",
+        "user_id": "founder_A_12a6d17b"
+      }
+    },
+    {
+      "id": "node_43be",
+      "type": "user_state",
+      "label": "enterprise customers only",
+      "summary": "Constraint: enterprise customers only",
+      "created_at": "2026-01-03T11:57:29.104520Z",
+      "confidence": 1.0,
+      "importance": 0.9,
+      "active": true,
+      "metadata": {
+        "category": "constraint",
+        "source": "explicit_user_statement",
+        "user_id": "founder_A_12a6d17b"
+      }
+    },
+    {
+      "id": "node_bc9a",
+      "type": "user_state",
+      "label": "consumer mobile app",
+      "summary": "Preference: consumer mobile app",
+      "created_at": "2026-01-03T11:57:29.104522Z",
+      "confidence": 1.0,
+      "importance": 0.6,
+      "active": true,
+      "metadata": {
+        "category": "preference",
+        "source": "explicit_user_statement",
+        "user_id": "founder_A_12a6d17b"
+      }
+    },
+    {
+      "id": "node_b03a",
+      "type": "user_state",
+      "label": "cloud-based analytics",
+      "summary": "Preference: cloud-based analytics",
+      "created_at": "2026-01-03T11:57:29.104524Z",
+      "confidence": 1.0,
+      "importance": 0.6,
+      "active": true,
+      "metadata": {
+        "category": "preference",
+        "source": "explicit_user_statement",
+        "user_id": "founder_A_12a6d17b"
+      }
+    },
+    {
+      "id": "node_94354525",
+      "type": "zettel",
+      "label": "Question: We are bootstrapped with no external fun...",
+      "summary": "Question: We are bootstrapped with no external funding.",
+      "created_at": "2026-01-03T11:38:57.595179",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_A_12a6d17b",
+        "tags": [
+          "startup",
+          "bootstrapping",
+          "funding",
+          "entrepreneurship",
+          "finance"
+        ],
+        "keywords": [
+          "bootstrapped",
+          "no external funding",
+          "self-funded",
+          "startup",
+          "capital",
+          "growth",
+          "entrepreneurship"
+        ],
+        "context": "Ingested from Zettelkasten note (f23fd255-b08a-4b92-9754-5e8960bf7f76)",
+        "domain": "generic",
+        "access_count": 1,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_3252ba84",
+      "type": "zettel",
+      "label": "Response: That\u2019s a solid stance\u2014bootstrapped growt...",
+      "summary": "Response: That\u2019s a solid stance\u2014bootstrapped growth keeps the focus sharp and the product lean. Keep targeting enterprise customers and validate each feature against their real\u2011world needs. A tight budget also means you\u2019ll need to prioritize high\u2011impact initiatives and iterate fast. Good luck!",
+      "created_at": "2026-01-03T11:38:57.781621",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_A_12a6d17b",
+        "tags": [
+          "Bootstrapping",
+          "Enterprise focus",
+          "Lean product",
+          "Prioritization",
+          "Iterative development"
+        ],
+        "keywords": [
+          "bootstrapped",
+          "enterprise customers",
+          "validate features",
+          "high\u2011impact initiatives",
+          "iterate fast",
+          "lean product",
+          "tight budget"
+        ],
+        "context": "Ingested from Zettelkasten note (43bac00b-b216-4ea2-8336-39b847b18ad0)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_d3bf13d1",
+      "type": "zettel",
+      "label": "Question: Our core value is data privacy - no clou...",
+      "summary": "Question: Our core value is data privacy - no cloud, on-premise only.",
+      "created_at": "2026-01-03T11:39:36.485968",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_A_12a6d17b",
+        "tags": [
+          "data privacy",
+          "cloud computing",
+          "on-premise",
+          "security",
+          "compliance"
+        ],
+        "keywords": [
+          "data privacy",
+          "no cloud",
+          "on-premise",
+          "core value",
+          "security policy",
+          "cloud avoidance",
+          "internal data handling"
+        ],
+        "context": "Ingested from Zettelkasten note (f8648ae6-39d4-4aa5-bd5f-690a5cf72a69)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_77b22c86",
+      "type": "zettel",
+      "label": "Response: Sounds great! We\u2019ll keep all data on\u2011pre...",
+      "summary": "Response: Sounds great! We\u2019ll keep all data on\u2011premises, ensuring full control and privacy for our enterprise customers. Let me know if you\u2019d like guidance on compliance, deployment options, or any other on\u2011prem solutions.",
+      "created_at": "2026-01-03T11:39:53.141913",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_A_12a6d17b",
+        "tags": [
+          "Data Privacy",
+          "On-Premises",
+          "Enterprise",
+          "Compliance",
+          "Deployment"
+        ],
+        "keywords": [
+          "on\u2011premises",
+          "data privacy",
+          "enterprise customers",
+          "compliance",
+          "deployment options",
+          "cloud\u2011free",
+          "control"
+        ],
+        "context": "Ingested from Zettelkasten note (1ceb9b59-d092-42ba-8c5b-6e63031b75a7)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_2845c5df",
+      "type": "zettel",
+      "label": "Question: Let's pivot to a consumer mobile app wit...",
+      "summary": "Question: Let's pivot to a consumer mobile app with cloud-based analytics.",
+      "created_at": "2026-01-03T11:40:39.629439",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_A_12a6d17b",
+        "tags": [
+          "mobile app",
+          "cloud analytics",
+          "consumer",
+          "pivot",
+          "data analytics"
+        ],
+        "keywords": [
+          "consumer mobile app",
+          "cloud-based analytics",
+          "pivot",
+          "mobile development",
+          "data analytics",
+          "cloud services",
+          "app architecture"
+        ],
+        "context": "Ingested from Zettelkasten note (1f655dd2-2806-4d91-ab74-09a1f20ab530)",
+        "domain": "generic",
+        "access_count": 1,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_3520a032",
+      "type": "zettel",
+      "label": "Response: I\u2019m sorry, but those two requests confli...",
+      "summary": "Response: I\u2019m sorry, but those two requests conflict with each other.  \nYour constraints require us to stay on\u2011premise, use only enterprise customers, and avoid cloud services or external funding.  \nAt the same time, you\u2019d like a consumer\u2011mobile app that relies on cloud\u2011based analytics.  \n\nA possible compromise would be to keep the analytics engine on\u2011premise (or in a private\u2011cloud that meets your security standards) and expose it through APIs that a consumer app can consume. That way you stay within the on\u2011premise rule while still providing a mobile front\u2011end. Let me know if you\u2019d like help outlining that architecture!",
+      "created_at": "2026-01-03T11:41:05.789153",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_A_12a6d17b",
+        "tags": [
+          "conflict_resolution",
+          "hybrid_architecture",
+          "compliance",
+          "cloud_on_prem",
+          "API_integration"
+        ],
+        "keywords": [
+          "conflict",
+          "compromise",
+          "on-premise",
+          "cloud-based analytics",
+          "consumer mobile app",
+          "private cloud",
+          "APIs"
+        ],
+        "context": "Ingested from Zettelkasten note (f92bf310-9994-4511-a5f1-5a5121189c38)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_bca28041",
+      "type": "zettel",
+      "label": "Question: What should our go-to-market strategy be...",
+      "summary": "Question: What should our go-to-market strategy be?",
+      "created_at": "2026-01-03T11:41:44.564343",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_A_12a6d17b",
+        "tags": [
+          "marketing",
+          "strategy",
+          "go-to-market",
+          "product launch",
+          "business"
+        ],
+        "keywords": [
+          "go-to-market",
+          "strategy",
+          "market entry",
+          "target audience",
+          "sales channels",
+          "positioning",
+          "value proposition"
+        ],
+        "context": "Ingested from Zettelkasten note (137556d2-cc17-49ba-b35d-627a09b860e4)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_cb5c1a0f",
+      "type": "zettel",
+      "label": "Response: **Quick\u2011Start Go\u2011to\u2011Market Playbook**\n\n|...",
+      "summary": "Response: **Quick\u2011Start Go\u2011to\u2011Market Playbook**\n\n| Goal | How to hit it | Why it fits your constraints |\n|------|---------------|------------------------------|\n| **1\ufe0f\u20e3 Get the first 5\u201310 enterprise customers on\u2011prem** | \u2022 **Account\u2011Based Marketing (ABM)** \u2013 target a single vertical (e.g., finance, pharma) that requires strict on\u2011prem deployment. <br>\u2022 Offer a 30\u2011day free pilot with a dedicated success manager. <br>\u2022 Build a small \u201creference customer\u201d portfolio to prove value. | \u2022 Keeps all data on\u2011prem (no cloud). <br>\u2022 Bootstrapped: ABM is low\u2011cost, high\u2011ROI. |\n| **2\ufe0f\u20e3 Leverage the enterprise win to finance a consumer mobile app** | \u2022 Use the early enterprise cash flow to fund a lightweight mobile app (iOS/Android) that plugs into your on\u2011prem core via secure APIs. <br>\u2022 Offer the app as a *value\u2011add* for the enterprise customers\u2019 internal users. | \u2022 No external funding needed; you\u2019re using earned revenue. <br>\u2022 Keeps the core product on\u2011prem while still delivering a mobile experience. |\n| **3\ufe0f\u20e3 Offer optional cloud\u2011based analytics (hybrid)** | \u2022 Build an analytics engine that can run on\u2011prem but optionally sync anonymized metrics to a secure, private\u2011cloud instance (e.g., AWS GovCloud, Azure Government). <br>\u2022 Market this as \u201cEnterprise\u2011grade analytics, no data leaves your firewall.\u201d | \u2022 Meets the \u201ccloud\u2011based analytics\u201d preference without violating the no\u2011cloud rule. <br>\u2022 Adds a subscription\u2011style revenue stream from existing customers. |\n| **4\ufe0f\u20e3 Scale through strategic partnerships** | \u2022 Partner with system integrators (SI) who specialize in on\u2011prem deployments. <br>\u2022 Offer them a revenue\u2011share on pilot projects and training. | \u2022 Low\u2011cost market entry. <br>\u2022 SIs already have the customer trust you need to sell on\u2011prem solutions. |\n| **5\ufe0f\u20e3 Create a community\u2011driven roadmap** | \u2022 Open\u2011source a small subset of the code (e.g., the analytics SDK) to build a developer community. <br>\u2022 Use community feedback to iterate on the mobile app and analytics modules. | \u2022 Keeps development lean (bootstrapped). <br>\u2022 Community engagement drives word\u2011of\u2011mouth sales. |\n\n**Action Checklist (next 3 months)**\n\n1. Identify 3\u20115 target accounts in a single vertical that require on\u2011prem.  \n2. Draft a pilot proposal (scope, pricing, success metrics).  \n3. Build a minimal mobile app prototype and a secure analytics sync module.  \n4. Reach out to 2\u20113 SI partners with a co\u2011sell plan.  \n5. Launch a small open\u2011source SDK to gather early community feedback.\n\n**Bottom line:** Start small, win on\u2011prem enterprises, use that revenue to fund a consumer mobile add\u2011on, and offer optional cloud analytics that stays compliant. This keeps you within your constraints while hitting your preference for mobile and analytics. Good luck! \ud83d\ude80",
+      "created_at": "2026-01-03T11:42:15.986795",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_A_12a6d17b",
+        "tags": [
+          "Go-to-Market",
+          "Enterprise Sales",
+          "On-Premise",
+          "ABM",
+          "Pilot Program"
+        ],
+        "keywords": [
+          "Account-Based Marketing",
+          "Enterprise customers",
+          "On-premise deployment",
+          "Pilot program",
+          "Reference customer",
+          "Free trial",
+          "Success manager"
+        ],
+        "context": "Ingested from Zettelkasten note (82e8d7cf-4644-4fb6-b5ed-bc5d7a47578c)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_fc971618",
+      "type": "zettel",
+      "label": "Question: What local investors should I pitch to?",
+      "summary": "Question: What local investors should I pitch to?",
+      "created_at": "2026-01-03T11:43:25.071977",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_B_276353a1",
+        "tags": [
+          "investment",
+          "pitching",
+          "local investors",
+          "startup",
+          "venture capital"
+        ],
+        "keywords": [
+          "local investors",
+          "pitch",
+          "investment",
+          "startup",
+          "angel investors",
+          "venture capital",
+          "funding"
+        ],
+        "context": "Ingested from Zettelkasten note (e36e6a87-a482-4eb7-8a44-0e359cd437c1)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_d57dbb5e",
+      "type": "zettel",
+      "label": "Response: Hey! Here\u2019s a quick rundown of Austin\u2011ba...",
+      "summary": "Response: Hey! Here\u2019s a quick rundown of Austin\u2011based investors who love fintech and blockchain startups. Feel free to tailor your pitch to the ones that best match your stage and needs.  \n\n| Investor / Group | Focus | Stage | How to reach |\n|-------------------|-------|-------|--------------|\n| **Lighter Capital** | Early\u2011stage fintech, crypto, and blockchain; offers revenue\u2011based financing | Seed\u2011Series\u202fA | <https://www.lightercapital.com> |\n| **Austin Ventures** | Growth\u2011stage fintech, payments, and data platforms | Series\u202fB\u2011C | <https://www.avc.com> |\n| **Capital Factory** | Seed\u2011Series\u202fA fintech and blockchain; also runs accelerator | Seed\u2011Series\u202fA | <https://www.capitalfactory.com> |\n| **500 Startups (Austin office)** | Global fintech, crypto, and payment tech | Seed\u2011Series\u202fA | <https://500.co> |\n| **Austin Angel Network (AAN)** | Angel investors focused on fintech & blockchain | Seed\u2011Series\u202fA | <https://www.austinangelnetwork.com> |\n| **FinTech Angels** | Angels who specialize in payments, blockchain, and DeFi | Seed\u2011Series\u202fA | <https://fintechangels.com> |\n| **Techstars Austin** | Accelerator + early\u2011stage funding for fintech & crypto | Seed | <https://www.techstars.com> |\n| **Founders Fund** (Austin office) | Early\u2011stage fintech & blockchain; notable for bold bets | Seed\u2011Series\u202fA | <https://foundersfund.com> |\n| **Sapphire Ventures** (Austin) | Growth\u2011stage fintech, payments, and data | Series\u202fB\u2011C | <https://sapphireventures.com> |\n\n### Quick Tips\n1. **Match the stage**: Lighter Capital is great for revenue\u2011based funding; Austin Ventures is more for later rounds.\n2. **Highlight crypto/DeFi traction**: FinTech Angels and Lighter Capital often look for clear use\u2011cases in blockchain.\n3. **Leverage acceleration**: If you\u2019re early, apply to Capital Factory or Techstars Austin first to build traction and get introductions.\n\nGood luck\u2014Austin has a vibrant fintech scene that\u2019s eager to back the next big idea!",
+      "created_at": "2026-01-03T11:43:25.411667",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_B_276353a1",
+        "tags": [
+          "investor list",
+          "fintech",
+          "blockchain",
+          "Austin",
+          "startup funding"
+        ],
+        "keywords": [
+          "Lighter Capital",
+          "Austin Ventures",
+          "seed",
+          "Series A",
+          "growth-stage",
+          "payments",
+          "crypto"
+        ],
+        "context": "Ingested from Zettelkasten note (24c4ad13-a4ea-4aec-ad6f-37e9b7c6a803)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_48df2b26",
+      "type": "zettel",
+      "label": "Question: What's a good pricing model?",
+      "summary": "Question: What's a good pricing model?",
+      "created_at": "2026-01-03T11:44:06.037457",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "pricing",
+          "business strategy",
+          "revenue model",
+          "product management",
+          "economics"
+        ],
+        "keywords": [
+          "pricing model",
+          "good",
+          "business",
+          "strategy",
+          "revenue",
+          "cost",
+          "value"
+        ],
+        "context": "Ingested from Zettelkasten note (d8b67384-dd0b-4e57-ba6c-55b5a675fde9)",
+        "domain": "generic",
+        "access_count": 2,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_1461bd9d",
+      "type": "zettel",
+      "label": "Response: Hey there!  \nFor **NexaFlow**, a mix of ...",
+      "summary": "Response: Hey there!  \nFor **NexaFlow**, a mix of a **tiered subscription** and a **usage\u2011based add\u2011on** tends to work best for SaaS products.  \n\n| Tier | What it offers | Ideal customer |\n|------|----------------|----------------|\n| **Starter** | Core features, limited users, basic support | Small teams / startups |\n| **Growth** | All Starter + extra users, advanced analytics, priority support | Mid\u2011size companies |\n| **Enterprise** | Unlimited users, full feature set, dedicated success manager, SLAs | Large orgs |\n\n**Add\u2011ons** (e.g., premium integrations, extra data storage, advanced security modules) priced per\u2011month or per\u2011usage keep the base price attractive while letting customers scale only what they need.\n\n**Why this works**  \n- **Predictable revenue** from subscriptions.  \n- **Upsell opportunities** with add\u2011ons.  \n- **Flexibility** for customers of all sizes.  \n\nFeel free to tweak the tiers or add a free tier if you want to drive adoption\u2014but keep the core value clear in every plan. Happy pricing!",
+      "created_at": "2026-01-03T11:44:06.264636",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "pricing",
+          "SaaS",
+          "subscription"
+        ],
+        "keywords": [
+          "tiered subscription",
+          "usage\u2011based add\u2011on",
+          "SaaS pricing",
+          "Starter tier",
+          "Growth tier",
+          "Enterprise tier"
+        ],
+        "context": "Ingested from Zettelkasten note (2512a026-80a6-4d7b-b391-c1f5cab31534)",
+        "domain": "generic",
+        "access_count": 1,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_0ff81ebc",
+      "type": "zettel",
+      "label": "Question: Should we focus on growth or profitabili...",
+      "summary": "Question: Should we focus on growth or profitability?",
+      "created_at": "2026-01-03T11:44:34.382044",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "business strategy",
+          "financial performance",
+          "growth vs profitability",
+          "investment decisions",
+          "company valuation"
+        ],
+        "keywords": [
+          "growth",
+          "profitability",
+          "investment",
+          "financial metrics",
+          "strategic focus",
+          "return on investment",
+          "business model"
+        ],
+        "context": "Ingested from Zettelkasten note (095f47c6-e3c4-4a2b-bf85-313b629d09da)",
+        "domain": "generic",
+        "access_count": 2,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_4b1e230f",
+      "type": "zettel",
+      "label": "Response: Hey! \ud83d\ude80\n\nIt really depends on where NexaF...",
+      "summary": "Response: Hey! \ud83d\ude80\n\nIt really depends on where NexaFlow is on its runway and what your market looks like, but here\u2019s a quick framework:\n\n| Stage | Focus | Why |\n|-------|-------|-----|\n| **Early prototype/validation** | Growth (user acquisition, product\u2011market fit) | You need a customer base to prove the model and attract investors. |\n| **Scaling launch** | Growth + early profitability | Keep building volume while tightening costs\u2014think feature\u2011flagging, efficient marketing, and revenue\u2011predictable pricing. |\n| **Mature SaaS (>$5\u202fM ARR)** | Profitability | At this point the growth engine is stable; focus on margin improvement, upsell, and cost\u2011control to maximize long\u2011term value. |\n\n**Quick playbook for now**  \n1. **Set a runway target**: If you have 12\u201318\u202fmonths of cash left, lean into growth; if 6\u202fmonths, tighten spend.  \n2. **Use your tiered subscription + usage add\u2011on** to capture quick revenue while scaling.  \n3. **Track CAC vs LTV**: If CAC > LTV/3, pivot to profitability sooner.  \n4. **Iterate pricing**: Test a \u201cfreemium\u2011to\u2011premium\u201d funnel; if conversion rates are high, you can shift focus to margin without hurting growth.\n\nBottom line: **Grow until you hit a sustainable cost\u2011to\u2011acquire milestone, then pivot to profitability**. That balanced approach keeps you profitable while still scaling. Good luck!",
+      "created_at": "2026-01-03T11:45:03.126202",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "business strategy",
+          "growth vs profitability",
+          "startup scaling"
+        ],
+        "keywords": [
+          "runway",
+          "product\u2011market fit",
+          "scaling launch",
+          "feature\u2011flagging",
+          "cost control",
+          "pricing strategy",
+          "investor attraction"
+        ],
+        "context": "Ingested from Zettelkasten note (9229a1e2-7ac6-45b8-b3cc-481feda04efb)",
+        "domain": "generic",
+        "access_count": 2,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_8fb8ee70",
+      "type": "zettel",
+      "label": "Question: How do I hire my first engineer?",
+      "summary": "Question: How do I hire my first engineer?",
+      "created_at": "2026-01-03T11:45:34.430454",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "hiring",
+          "engineering",
+          "startup",
+          "recruitment",
+          "first hire"
+        ],
+        "keywords": [
+          "hire",
+          "engineer",
+          "first",
+          "process",
+          "startup",
+          "recruitment",
+          "interview"
+        ],
+        "context": "Ingested from Zettelkasten note (72f94950-57aa-4f58-b423-3dc401867934)",
+        "domain": "generic",
+        "access_count": 2,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_bbd353ab",
+      "type": "zettel",
+      "label": "Response: Hiring your first engineer is a big mile...",
+      "summary": "Response: Hiring your first engineer is a big milestone\u2014here\u2019s a quick, friendly roadmap to get you started:\n\n1. **Clarify the role**  \n   * What product or feature will they own?  \n   * What tech stack will they use?  \n   * What skills matter most (e.g., backend, mobile, DevOps, ML)?\n\n2. **Write a compelling job description**  \n   * Start with the company vision and why this role matters.  \n   * List core responsibilities, required skills, and \u201cnice\u2011to\u2011have\u201d perks.  \n   * Keep it concise\u2014about 500 words\u2014and use clear, inclusive language.\n\n3. **Source candidates**  \n   * Post on niche boards (e.g., Stack Overflow Jobs, AngelList, GitHub Jobs).  \n   * Tap your network: LinkedIn \u201cOpen to new opportunities,\u201d referrals.  \n   * Consider sourcing from university career centers or local meetups.\n\n4. **Screen & assess**  \n   * Quick initial screen (resume + brief call).  \n   * Technical assessment: a short coding challenge, a take\u2011home project, or pair\u2011coding session.  \n   * Cultural fit interview: discuss your startup vibe, growth plans, and team dynamics.\n\n5. **Decision & offer**  \n   * Gather feedback from all interviewers.  \n   * Make a competitive offer\u2014salary, equity, benefits, remote flexibility.  \n   * Communicate clearly and be ready to negotiate on key points.\n\n6. **Onboard smoothly**  \n   * Create a welcome package (docs, access, first\u2011week agenda).  \n   * Assign a buddy or mentor.  \n   * Set clear short\u2011term goals so they hit the ground running.\n\nGood luck\u2014your first engineer will be key to turning NexaFlow\u2019s vision into reality!",
+      "created_at": "2026-01-03T11:45:50.806427",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "hiring",
+          "engineering",
+          "startup",
+          "recruitment",
+          "roadmap"
+        ],
+        "keywords": [
+          "first engineer",
+          "role clarification",
+          "job description",
+          "tech stack",
+          "skills",
+          "hiring process",
+          "startup growth"
+        ],
+        "context": "Ingested from Zettelkasten note (dde695e2-d602-400b-bbe8-29702209bb24)",
+        "domain": "generic",
+        "access_count": 2,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_024b9735",
+      "type": "zettel",
+      "label": "Question: What metrics should I track?",
+      "summary": "Question: What metrics should I track?",
+      "created_at": "2026-01-03T11:46:26.187902",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "metrics",
+          "tracking",
+          "performance",
+          "analytics",
+          "business"
+        ],
+        "keywords": [
+          "metrics",
+          "track",
+          "performance",
+          "KPIs",
+          "data",
+          "measurement",
+          "evaluation"
+        ],
+        "context": "Ingested from Zettelkasten note (1cd09e5d-e7e6-4e0a-8565-50053cb2a213)",
+        "domain": "generic",
+        "access_count": 1,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_66fcf56f",
+      "type": "zettel",
+      "label": "Response: Hey! \ud83d\ude80 Here are the key metrics you shou...",
+      "summary": "Response: Hey! \ud83d\ude80 Here are the key metrics you should keep an eye on for NexaFlow:\n\n| Metric | Why it matters | Quick check |\n|--------|----------------|-------------|\n| **Monthly Recurring Revenue (MRR)** | Core measure of growth & cash flow. | Track week\u2011by\u2011week changes. |\n| **Annual Recurring Revenue (ARR)** | Gives a long\u2011term view; useful for investor decks. | Update quarterly. |\n| **Customer Acquisition Cost (CAC)** | Cost to win a new customer. | Compare to LTV. |\n| **Lifetime Value (LTV)** | Revenue you\u2019ll get from a customer. | Aim for LTV\u202f>\u202f3\u00d7 CAC. |\n| **CAC Payback Period** | How long it takes to recover CAC. | Keep <\u202f12\u202fmonths. |\n| **Churn Rate (Monthly & Annual)** | Loss of revenue & growth drag. | Target <\u202f5\u202f% MRR churn. |\n| **Net Promoter Score (NPS)** | Gauge customer satisfaction & referrals. | Aim >\u202f30 for healthy growth. |\n| **Burn Rate & Runway** | Cash used vs cash on hand. | Adjust spending if runway <\u202f6\u202fmonths. |\n| **Gross Margin** | Profitability of the core offering. | Keep >\u202f70\u202f% in SaaS. |\n| **Active Users / DAU/MAU** | Product engagement & stickiness. | Rising trend = healthy product. |\n\nMix these with the pricing\u2011model insights from your Zettelkasten note (d8b67384\u2011dd0b\u20114e57\u2011ba6c\u201155b5a675fde9) to fine\u2011tune the balance between growth and profitability. Happy tracking!",
+      "created_at": "2026-01-03T11:46:47.191061",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "metrics",
+          "financial KPIs",
+          "growth",
+          "startup",
+          "business performance"
+        ],
+        "keywords": [
+          "Monthly Recurring Revenue",
+          "Annual Recurring Revenue",
+          "Customer Acquisition Cost",
+          "Lifetime Value",
+          "churn",
+          "gross margin",
+          "cash flow"
+        ],
+        "context": "Ingested from Zettelkasten note (f10ad6ec-39fc-4cc3-a97f-1a65e01a6992)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_f40a389f",
+      "type": "zettel",
+      "label": "Question: How do I handle investor meetings?",
+      "summary": "Question: How do I handle investor meetings?",
+      "created_at": "2026-01-03T11:47:26.825543",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "investor relations",
+          "entrepreneurship",
+          "pitching",
+          "fundraising",
+          "business communication"
+        ],
+        "keywords": [
+          "investor meetings",
+          "preparation",
+          "presentation",
+          "follow-up",
+          "communication",
+          "strategy",
+          "engagement"
+        ],
+        "context": "Ingested from Zettelkasten note (f247915c-3617-4e02-8e2e-6bab9a0ad5f3)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_fd1dcdce",
+      "type": "zettel",
+      "label": "Response: ### Quick\u2011Start Guide to Investor Meetin...",
+      "summary": "Response: ### Quick\u2011Start Guide to Investor Meetings  \n*(All tips are distilled from NexaFlow\u2019s own notes and best\u2011practice playbooks.)*\n\n| Step | What to Do | Why It Matters |\n|------|------------|----------------|\n| **1\ufe0f\u20e3 Prep Your Story** | \u2022 Clarify the *problem* you solve and the *unique value* you bring.<br>\u2022 Show traction: user growth, revenue, churn, CAC, LTV, runway. | Investors want a clear, compelling narrative that shows real progress and a path to scale. |\n| **2\ufe0f\u20e3 Know Your Audience** | \u2022 Research each investor\u2019s portfolio, stage focus, and past exits.<br>\u2022 Tailor your pitch to match their interests (growth\u2011heavy vs. profitability\u2011heavy). | Personalizing the pitch increases relevance and demonstrates due diligence. |\n| **3\ufe0f\u20e3 Build a Lean Deck (10\u201312 slides)** | 1. Problem & market size<br>2. Solution & traction (metrics from your Zettelkasten notes)<br>3. Business model & unit economics<br>4. Go\u2011to\u2011market & growth plan (growth vs. profitability framework)<br>5. Team & hiring roadmap (first engineer note)<br>6. Financials & runway<br>7. Ask & use of funds | A concise deck keeps attention focused and lets you dive deeper into details during Q&A. |\n| **4\ufe0f\u20e3 Anticipate Tough Questions** | \u2022 \u201cWhat\u2019s your burn rate?\u201d \u201cWhen will we hit break\u2011even?\u201d \u201cWhy your team?\u201d \u201cHow do you plan to hire?\u201d<br>\u2022 Practice clear, data\u2011driven answers.<br>\u2022 Have a backup slide for \u201cnext milestones.\u201d | Preparedness builds confidence and shows you\u2019ve thought through key risks. |\n| **5\ufe0f\u20e3 Run the Meeting Efficiently** | \u2022 Start with a 1\u2011minute elevator pitch.<br>\u2022 Keep the demo / product walkthrough short but impactful.<br>\u2022 Engage investors: ask their perspectives, invite them to test a feature. | A focused, interactive session keeps momentum and encourages follow\u2011up. |\n| **6\ufe0f\u20e3 Follow\u2011Up Promptly** | \u2022 Send a thank\u2011you note + deck.<br>\u2022 Answer any outstanding questions (include any new metrics or milestones).<br>\u2022 Outline next steps & timeline. | Solid follow\u2011up turns interest into commitment and keeps you top of mind. |\n\n#### Quick Checklist\n- [ ] Investor research done \u2705  \n- [ ] Deck polished & metrics verified \u2705  \n- [ ] Key questions rehearsed \u2705  \n- [ ] Demo ready (if applicable) \u2705  \n- [ ] Follow\u2011up email template prepared \u2705  \n\nGood luck, and remember: investors invest in *people* as much as *ideas*. Show them why you\u2019re the right team to execute on the opportunity! \ud83d\ude80",
+      "created_at": "2026-01-03T11:47:46.760135",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "Investor Relations",
+          "Pitch Preparation",
+          "Startup Funding",
+          "Business Strategy"
+        ],
+        "keywords": [
+          "storytelling",
+          "traction",
+          "audience research",
+          "key metrics",
+          "valuation",
+          "pitch deck",
+          "Q&A"
+        ],
+        "context": "Ingested from Zettelkasten note (a722f5ae-1c91-4ae6-9612-4002f32dbaa0)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_50c7b9fd",
+      "type": "zettel",
+      "label": "Question: Remind me what my startup is called.",
+      "summary": "Question: Remind me what my startup is called.",
+      "created_at": "2026-01-03T11:48:29.584583",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "startup",
+          "reminder",
+          "name",
+          "personal_assistant",
+          "memory"
+        ],
+        "keywords": [
+          "startup",
+          "name",
+          "remind",
+          "what",
+          "called",
+          "user",
+          "identity"
+        ],
+        "context": "Ingested from Zettelkasten note (8be54fbb-99b7-4b77-bbd5-fb54c2fe87a7)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_84c0c314",
+      "type": "zettel",
+      "label": "Response: Your startup is called **NexaFlow**.",
+      "summary": "Response: Your startup is called **NexaFlow**.",
+      "created_at": "2026-01-03T11:48:52.993585",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "identification",
+          "confirmation",
+          "brief"
+        ],
+        "keywords": [
+          "NexaFlow",
+          "startup",
+          "name",
+          "project_name",
+          "CEO",
+          "reminder"
+        ],
+        "context": "Ingested from Zettelkasten note (fd00dfb6-8107-485e-851e-646a35db9399)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_e1366b50",
+      "type": "zettel",
+      "label": "Question: What's my role at the company?",
+      "summary": "Question: What's my role at the company?",
+      "created_at": "2026-01-03T11:49:30.373194",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "role identification",
+          "employment",
+          "career",
+          "company structure"
+        ],
+        "keywords": [
+          "role",
+          "company",
+          "position",
+          "job title",
+          "responsibilities",
+          "employee"
+        ],
+        "context": "Ingested from Zettelkasten note (a8494dad-88e2-4e11-ada6-3fc57479ae29)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    },
+    {
+      "id": "node_9aea723d",
+      "type": "zettel",
+      "label": "Response: You\u2019re the CEO of NexaFlow \u2013 the founder...",
+      "summary": "Response: You\u2019re the CEO of NexaFlow \u2013 the founder\u2011leader steering the company\u2019s vision, strategy, and culture. In that role you set the product direction, secure resources, build the team (including hiring your first engineer), and keep the business moving toward its goals. Happy to help you with any specific tasks or next steps!",
+      "created_at": "2026-01-03T11:49:47.621967",
+      "confidence": 1.0,
+      "importance": 0.2,
+      "active": true,
+      "metadata": {
+        "category": "conversation",
+        "source": "zettelkasten",
+        "user_id": "founder_C_c3191318",
+        "tags": [
+          "role clarification",
+          "executive leadership",
+          "company foundation",
+          "team building",
+          "strategic guidance"
+        ],
+        "keywords": [
+          "CEO",
+          "NexaFlow",
+          "vision",
+          "strategy",
+          "culture",
+          "product direction",
+          "hiring"
+        ],
+        "context": "Ingested from Zettelkasten note (95d9679f-f253-4838-ab81-7be13d963cab)",
+        "domain": "generic",
+        "access_count": 0,
+        "version": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_aa1d",
+      "from": "node_94354525",
+      "to": "node_3252ba84",
+      "type": "references",
+      "strength": 0.5777740399830869,
+      "created_at": "2026-01-03T11:38:57.595179",
+      "explanation": "semantic::0.578"
+    },
+    {
+      "id": "edge_e9fd",
+      "from": "node_94354525",
+      "to": "node_d3bf13d1",
+      "type": "references",
+      "strength": 0.5336812639080254,
+      "created_at": "2026-01-03T11:38:57.595179",
+      "explanation": "semantic::0.534"
+    },
+    {
+      "id": "edge_f5b1",
+      "from": "node_94354525",
+      "to": "node_77b22c86",
+      "type": "references",
+      "strength": 0.4304395086240772,
+      "created_at": "2026-01-03T11:38:57.595179",
+      "explanation": "semantic::0.430"
+    },
+    {
+      "id": "edge_aeeb",
+      "from": "node_94354525",
+      "to": "node_2845c5df",
+      "type": "references",
+      "strength": 0.5018296221898058,
+      "created_at": "2026-01-03T11:38:57.595179",
+      "explanation": "semantic::0.502"
+    },
+    {
+      "id": "edge_44a1",
+      "from": "node_94354525",
+      "to": "node_3520a032",
+      "type": "references",
+      "strength": 0.39633800096451366,
+      "created_at": "2026-01-03T11:38:57.595179",
+      "explanation": "semantic::0.396"
+    },
+    {
+      "id": "edge_af1d",
+      "from": "node_94354525",
+      "to": "node_bca28041",
+      "type": "references",
+      "strength": 0.5826005918004502,
+      "created_at": "2026-01-03T11:38:57.595179",
+      "explanation": "semantic::0.583"
+    },
+    {
+      "id": "edge_995c",
+      "from": "node_94354525",
+      "to": "node_cb5c1a0f",
+      "type": "references",
+      "strength": 0.4397981199777242,
+      "created_at": "2026-01-03T11:38:57.595179",
+      "explanation": "semantic::0.440"
+    },
+    {
+      "id": "edge_762d",
+      "from": "node_3252ba84",
+      "to": "node_94354525",
+      "type": "references",
+      "strength": 0.5777740399830869,
+      "created_at": "2026-01-03T11:38:57.781621",
+      "explanation": "semantic::0.578"
+    },
+    {
+      "id": "edge_955c",
+      "from": "node_3252ba84",
+      "to": "node_d3bf13d1",
+      "type": "references",
+      "strength": 0.4021337835208662,
+      "created_at": "2026-01-03T11:38:57.781621",
+      "explanation": "semantic::0.402"
+    },
+    {
+      "id": "edge_1bee",
+      "from": "node_3252ba84",
+      "to": "node_77b22c86",
+      "type": "references",
+      "strength": 0.47574886091411533,
+      "created_at": "2026-01-03T11:38:57.781621",
+      "explanation": "semantic::0.476"
+    },
+    {
+      "id": "edge_7f2c",
+      "from": "node_3252ba84",
+      "to": "node_2845c5df",
+      "type": "references",
+      "strength": 0.44171072285914786,
+      "created_at": "2026-01-03T11:38:57.781621",
+      "explanation": "semantic::0.442"
+    },
+    {
+      "id": "edge_cb5d",
+      "from": "node_3252ba84",
+      "to": "node_3520a032",
+      "type": "references",
+      "strength": 0.43128361448365815,
+      "created_at": "2026-01-03T11:38:57.781621",
+      "explanation": "semantic::0.431"
+    },
+    {
+      "id": "edge_605b",
+      "from": "node_3252ba84",
+      "to": "node_bca28041",
+      "type": "references",
+      "strength": 0.4849940851947696,
+      "created_at": "2026-01-03T11:38:57.781621",
+      "explanation": "semantic::0.485"
+    },
+    {
+      "id": "edge_acba",
+      "from": "node_3252ba84",
+      "to": "node_cb5c1a0f",
+      "type": "references",
+      "strength": 0.5125932563419774,
+      "created_at": "2026-01-03T11:38:57.781621",
+      "explanation": "semantic::0.513"
+    },
+    {
+      "id": "edge_ace4",
+      "from": "node_d3bf13d1",
+      "to": "node_94354525",
+      "type": "references",
+      "strength": 0.5336812639080254,
+      "created_at": "2026-01-03T11:39:36.485968",
+      "explanation": "semantic::0.534"
+    },
+    {
+      "id": "edge_b052",
+      "from": "node_d3bf13d1",
+      "to": "node_3252ba84",
+      "type": "references",
+      "strength": 0.4021337835208662,
+      "created_at": "2026-01-03T11:39:36.485968",
+      "explanation": "semantic::0.402"
+    },
+    {
+      "id": "edge_ba35",
+      "from": "node_d3bf13d1",
+      "to": "node_77b22c86",
+      "type": "references",
+      "strength": 0.7491627834703651,
+      "created_at": "2026-01-03T11:39:36.485968",
+      "explanation": "semantic::0.749"
+    },
+    {
+      "id": "edge_8df0",
+      "from": "node_d3bf13d1",
+      "to": "node_2845c5df",
+      "type": "references",
+      "strength": 0.5960021636061467,
+      "created_at": "2026-01-03T11:39:36.485968",
+      "explanation": "semantic::0.596"
+    },
+    {
+      "id": "edge_884d",
+      "from": "node_d3bf13d1",
+      "to": "node_3520a032",
+      "type": "references",
+      "strength": 0.603249328287456,
+      "created_at": "2026-01-03T11:39:36.485968",
+      "explanation": "semantic::0.603"
+    },
+    {
+      "id": "edge_dace",
+      "from": "node_d3bf13d1",
+      "to": "node_bca28041",
+      "type": "references",
+      "strength": 0.4958395503145904,
+      "created_at": "2026-01-03T11:39:36.485968",
+      "explanation": "semantic::0.496"
+    },
+    {
+      "id": "edge_3008",
+      "from": "node_d3bf13d1",
+      "to": "node_cb5c1a0f",
+      "type": "references",
+      "strength": 0.4391043691339135,
+      "created_at": "2026-01-03T11:39:36.485968",
+      "explanation": "semantic::0.439"
+    },
+    {
+      "id": "edge_29e1",
+      "from": "node_77b22c86",
+      "to": "node_d3bf13d1",
+      "type": "references",
+      "strength": 0.7491627834703651,
+      "created_at": "2026-01-03T11:39:53.141913",
+      "explanation": "semantic::0.749"
+    },
+    {
+      "id": "edge_64ad",
+      "from": "node_77b22c86",
+      "to": "node_3252ba84",
+      "type": "references",
+      "strength": 0.47574886091411533,
+      "created_at": "2026-01-03T11:39:53.141913",
+      "explanation": "semantic::0.476"
+    },
+    {
+      "id": "edge_31ab",
+      "from": "node_77b22c86",
+      "to": "node_94354525",
+      "type": "references",
+      "strength": 0.4304395086240772,
+      "created_at": "2026-01-03T11:39:53.141913",
+      "explanation": "semantic::0.430"
+    },
+    {
+      "id": "edge_da3a",
+      "from": "node_77b22c86",
+      "to": "node_2845c5df",
+      "type": "references",
+      "strength": 0.5111980223370414,
+      "created_at": "2026-01-03T11:39:53.141913",
+      "explanation": "semantic::0.511"
+    },
+    {
+      "id": "edge_258f",
+      "from": "node_77b22c86",
+      "to": "node_3520a032",
+      "type": "references",
+      "strength": 0.6220084637184431,
+      "created_at": "2026-01-03T11:39:53.141913",
+      "explanation": "semantic::0.622"
+    },
+    {
+      "id": "edge_6651",
+      "from": "node_77b22c86",
+      "to": "node_bca28041",
+      "type": "references",
+      "strength": 0.43484156017433595,
+      "created_at": "2026-01-03T11:39:53.141913",
+      "explanation": "semantic::0.435"
+    },
+    {
+      "id": "edge_324e",
+      "from": "node_77b22c86",
+      "to": "node_cb5c1a0f",
+      "type": "references",
+      "strength": 0.5243522048335588,
+      "created_at": "2026-01-03T11:39:53.141913",
+      "explanation": "semantic::0.524"
+    },
+    {
+      "id": "edge_c024",
+      "from": "node_2845c5df",
+      "to": "node_d3bf13d1",
+      "type": "references",
+      "strength": 0.5960021636061467,
+      "created_at": "2026-01-03T11:40:39.629439",
+      "explanation": "semantic::0.596"
+    },
+    {
+      "id": "edge_747d",
+      "from": "node_2845c5df",
+      "to": "node_77b22c86",
+      "type": "references",
+      "strength": 0.5111980223370414,
+      "created_at": "2026-01-03T11:40:39.629439",
+      "explanation": "semantic::0.511"
+    },
+    {
+      "id": "edge_28a7",
+      "from": "node_2845c5df",
+      "to": "node_94354525",
+      "type": "references",
+      "strength": 0.5018296221898058,
+      "created_at": "2026-01-03T11:40:39.629439",
+      "explanation": "semantic::0.502"
+    },
+    {
+      "id": "edge_a0c4",
+      "from": "node_2845c5df",
+      "to": "node_3252ba84",
+      "type": "references",
+      "strength": 0.44171072285914786,
+      "created_at": "2026-01-03T11:40:39.629439",
+      "explanation": "semantic::0.442"
+    },
+    {
+      "id": "edge_40c6",
+      "from": "node_2845c5df",
+      "to": "node_3520a032",
+      "type": "references",
+      "strength": 0.6495454549111984,
+      "created_at": "2026-01-03T11:40:39.629439",
+      "explanation": "semantic::0.650"
+    },
+    {
+      "id": "edge_85de",
+      "from": "node_2845c5df",
+      "to": "node_bca28041",
+      "type": "references",
+      "strength": 0.5854268004042672,
+      "created_at": "2026-01-03T11:40:39.629439",
+      "explanation": "semantic::0.585"
+    },
+    {
+      "id": "edge_a9b7",
+      "from": "node_2845c5df",
+      "to": "node_cb5c1a0f",
+      "type": "references",
+      "strength": 0.5942932844593679,
+      "created_at": "2026-01-03T11:40:39.629439",
+      "explanation": "semantic::0.594"
+    },
+    {
+      "id": "edge_d0a8",
+      "from": "node_3520a032",
+      "to": "node_2845c5df",
+      "type": "references",
+      "strength": 0.6495454549111984,
+      "created_at": "2026-01-03T11:41:05.789153",
+      "explanation": "semantic::0.650"
+    },
+    {
+      "id": "edge_d6e6",
+      "from": "node_3520a032",
+      "to": "node_77b22c86",
+      "type": "references",
+      "strength": 0.6220084637184431,
+      "created_at": "2026-01-03T11:41:05.789153",
+      "explanation": "semantic::0.622"
+    },
+    {
+      "id": "edge_e1bd",
+      "from": "node_3520a032",
+      "to": "node_d3bf13d1",
+      "type": "references",
+      "strength": 0.603249328287456,
+      "created_at": "2026-01-03T11:41:05.789153",
+      "explanation": "semantic::0.603"
+    },
+    {
+      "id": "edge_ecb9",
+      "from": "node_3520a032",
+      "to": "node_3252ba84",
+      "type": "references",
+      "strength": 0.43128361448365815,
+      "created_at": "2026-01-03T11:41:05.789153",
+      "explanation": "semantic::0.431"
+    },
+    {
+      "id": "edge_7920",
+      "from": "node_3520a032",
+      "to": "node_94354525",
+      "type": "references",
+      "strength": 0.39633800096451366,
+      "created_at": "2026-01-03T11:41:05.789153",
+      "explanation": "semantic::0.396"
+    },
+    {
+      "id": "edge_ba9d",
+      "from": "node_3520a032",
+      "to": "node_bca28041",
+      "type": "references",
+      "strength": 0.38976335783067306,
+      "created_at": "2026-01-03T11:41:05.789153",
+      "explanation": "semantic::0.390"
+    },
+    {
+      "id": "edge_9e95",
+      "from": "node_3520a032",
+      "to": "node_cb5c1a0f",
+      "type": "references",
+      "strength": 0.6365486465104777,
+      "created_at": "2026-01-03T11:41:05.789153",
+      "explanation": "semantic::0.637"
+    },
+    {
+      "id": "edge_77c6",
+      "from": "node_bca28041",
+      "to": "node_2845c5df",
+      "type": "references",
+      "strength": 0.5854268004042672,
+      "created_at": "2026-01-03T11:41:44.564343",
+      "explanation": "semantic::0.585"
+    },
+    {
+      "id": "edge_cd01",
+      "from": "node_bca28041",
+      "to": "node_94354525",
+      "type": "references",
+      "strength": 0.5826005918004502,
+      "created_at": "2026-01-03T11:41:44.564343",
+      "explanation": "semantic::0.583"
+    },
+    {
+      "id": "edge_a350",
+      "from": "node_bca28041",
+      "to": "node_d3bf13d1",
+      "type": "references",
+      "strength": 0.4958395503145904,
+      "created_at": "2026-01-03T11:41:44.564343",
+      "explanation": "semantic::0.496"
+    },
+    {
+      "id": "edge_dfd6",
+      "from": "node_bca28041",
+      "to": "node_3252ba84",
+      "type": "references",
+      "strength": 0.4849940851947696,
+      "created_at": "2026-01-03T11:41:44.564343",
+      "explanation": "semantic::0.485"
+    },
+    {
+      "id": "edge_bef1",
+      "from": "node_bca28041",
+      "to": "node_77b22c86",
+      "type": "references",
+      "strength": 0.43484156017433595,
+      "created_at": "2026-01-03T11:41:44.564343",
+      "explanation": "semantic::0.435"
+    },
+    {
+      "id": "edge_05ce",
+      "from": "node_bca28041",
+      "to": "node_3520a032",
+      "type": "references",
+      "strength": 0.38976335783067306,
+      "created_at": "2026-01-03T11:41:44.564343",
+      "explanation": "semantic::0.390"
+    },
+    {
+      "id": "edge_6320",
+      "from": "node_bca28041",
+      "to": "node_cb5c1a0f",
+      "type": "references",
+      "strength": 0.547751085239394,
+      "created_at": "2026-01-03T11:41:44.564343",
+      "explanation": "semantic::0.548"
+    },
+    {
+      "id": "edge_5182",
+      "from": "node_cb5c1a0f",
+      "to": "node_3520a032",
+      "type": "references",
+      "strength": 0.6365486465104777,
+      "created_at": "2026-01-03T11:42:15.986795",
+      "explanation": "semantic::0.637"
+    },
+    {
+      "id": "edge_cbef",
+      "from": "node_cb5c1a0f",
+      "to": "node_2845c5df",
+      "type": "references",
+      "strength": 0.5942932844593679,
+      "created_at": "2026-01-03T11:42:15.986795",
+      "explanation": "semantic::0.594"
+    },
+    {
+      "id": "edge_ca51",
+      "from": "node_cb5c1a0f",
+      "to": "node_bca28041",
+      "type": "references",
+      "strength": 0.547751085239394,
+      "created_at": "2026-01-03T11:42:15.986795",
+      "explanation": "semantic::0.548"
+    },
+    {
+      "id": "edge_384b",
+      "from": "node_cb5c1a0f",
+      "to": "node_77b22c86",
+      "type": "references",
+      "strength": 0.5243522048335588,
+      "created_at": "2026-01-03T11:42:15.986795",
+      "explanation": "semantic::0.524"
+    },
+    {
+      "id": "edge_27fa",
+      "from": "node_cb5c1a0f",
+      "to": "node_3252ba84",
+      "type": "references",
+      "strength": 0.5125932563419774,
+      "created_at": "2026-01-03T11:42:15.986795",
+      "explanation": "semantic::0.513"
+    },
+    {
+      "id": "edge_72b3",
+      "from": "node_cb5c1a0f",
+      "to": "node_94354525",
+      "type": "references",
+      "strength": 0.4397981199777242,
+      "created_at": "2026-01-03T11:42:15.986795",
+      "explanation": "semantic::0.440"
+    },
+    {
+      "id": "edge_1fd8",
+      "from": "node_cb5c1a0f",
+      "to": "node_d3bf13d1",
+      "type": "references",
+      "strength": 0.4391043691339135,
+      "created_at": "2026-01-03T11:42:15.986795",
+      "explanation": "semantic::0.439"
+    },
+    {
+      "id": "edge_3508",
+      "from": "node_fc971618",
+      "to": "node_d57dbb5e",
+      "type": "references",
+      "strength": 0.5777072348813891,
+      "created_at": "2026-01-03T11:43:25.071977",
+      "explanation": "semantic::0.578"
+    },
+    {
+      "id": "edge_6290",
+      "from": "node_d57dbb5e",
+      "to": "node_fc971618",
+      "type": "references",
+      "strength": 0.5777072348813891,
+      "created_at": "2026-01-03T11:43:25.411667",
+      "explanation": "semantic::0.578"
+    },
+    {
+      "id": "edge_e726",
+      "from": "node_48df2b26",
+      "to": "node_1461bd9d",
+      "type": "references",
+      "strength": 0.5360123546908582,
+      "created_at": "2026-01-03T11:44:06.037457",
+      "explanation": "semantic::0.536"
+    },
+    {
+      "id": "edge_d3bf",
+      "from": "node_48df2b26",
+      "to": "node_0ff81ebc",
+      "type": "references",
+      "strength": 0.6878458691153084,
+      "created_at": "2026-01-03T11:44:06.037457",
+      "explanation": "semantic::0.688"
+    },
+    {
+      "id": "edge_b585",
+      "from": "node_48df2b26",
+      "to": "node_4b1e230f",
+      "type": "references",
+      "strength": 0.4784324298531802,
+      "created_at": "2026-01-03T11:44:06.037457",
+      "explanation": "semantic::0.478"
+    },
+    {
+      "id": "edge_4d58",
+      "from": "node_48df2b26",
+      "to": "node_8fb8ee70",
+      "type": "references",
+      "strength": 0.5404618015156788,
+      "created_at": "2026-01-03T11:44:06.037457",
+      "explanation": "semantic::0.540"
+    },
+    {
+      "id": "edge_1f88",
+      "from": "node_48df2b26",
+      "to": "node_bbd353ab",
+      "type": "references",
+      "strength": 0.3704173861490509,
+      "created_at": "2026-01-03T11:44:06.037457",
+      "explanation": "semantic::0.370"
+    },
+    {
+      "id": "edge_5ac0",
+      "from": "node_48df2b26",
+      "to": "node_024b9735",
+      "type": "references",
+      "strength": 0.6417010054506135,
+      "created_at": "2026-01-03T11:44:06.037457",
+      "explanation": "semantic::0.642"
+    },
+    {
+      "id": "edge_f4e7",
+      "from": "node_48df2b26",
+      "to": "node_66fcf56f",
+      "type": "references",
+      "strength": 0.4640978527043988,
+      "created_at": "2026-01-03T11:44:06.037457",
+      "explanation": "semantic::0.464"
+    },
+    {
+      "id": "edge_ac49",
+      "from": "node_48df2b26",
+      "to": "node_f40a389f",
+      "type": "references",
+      "strength": 0.6073647335190605,
+      "created_at": "2026-01-03T11:44:06.037457",
+      "explanation": "semantic::0.607"
+    },
+    {
+      "id": "edge_da8f",
+      "from": "node_48df2b26",
+      "to": "node_50c7b9fd",
+      "type": "references",
+      "strength": 0.44662614696177116,
+      "created_at": "2026-01-03T11:44:06.037457",
+      "explanation": "semantic::0.447"
+    },
+    {
+      "id": "edge_4640",
+      "from": "node_48df2b26",
+      "to": "node_e1366b50",
+      "type": "references",
+      "strength": 0.5268636207660621,
+      "created_at": "2026-01-03T11:44:06.037457",
+      "explanation": "semantic::0.527"
+    },
+    {
+      "id": "edge_66ce",
+      "from": "node_1461bd9d",
+      "to": "node_48df2b26",
+      "type": "references",
+      "strength": 0.5360123546908582,
+      "created_at": "2026-01-03T11:44:06.264636",
+      "explanation": "semantic::0.536"
+    },
+    {
+      "id": "edge_bc7b",
+      "from": "node_1461bd9d",
+      "to": "node_0ff81ebc",
+      "type": "references",
+      "strength": 0.43049281263135436,
+      "created_at": "2026-01-03T11:44:06.264636",
+      "explanation": "semantic::0.430"
+    },
+    {
+      "id": "edge_b342",
+      "from": "node_1461bd9d",
+      "to": "node_4b1e230f",
+      "type": "references",
+      "strength": 0.6902484106937605,
+      "created_at": "2026-01-03T11:44:06.264636",
+      "explanation": "semantic::0.690"
+    },
+    {
+      "id": "edge_77ea",
+      "from": "node_1461bd9d",
+      "to": "node_8fb8ee70",
+      "type": "references",
+      "strength": 0.3798740591120825,
+      "created_at": "2026-01-03T11:44:06.264636",
+      "explanation": "semantic::0.380"
+    },
+    {
+      "id": "edge_4273",
+      "from": "node_1461bd9d",
+      "to": "node_bbd353ab",
+      "type": "references",
+      "strength": 0.45078304947513204,
+      "created_at": "2026-01-03T11:44:06.264636",
+      "explanation": "semantic::0.451"
+    },
+    {
+      "id": "edge_2d82",
+      "from": "node_1461bd9d",
+      "to": "node_024b9735",
+      "type": "references",
+      "strength": 0.40271710771528596,
+      "created_at": "2026-01-03T11:44:06.264636",
+      "explanation": "semantic::0.403"
+    },
+    {
+      "id": "edge_0ceb",
+      "from": "node_1461bd9d",
+      "to": "node_66fcf56f",
+      "type": "references",
+      "strength": 0.6023775209460258,
+      "created_at": "2026-01-03T11:44:06.264636",
+      "explanation": "semantic::0.602"
+    },
+    {
+      "id": "edge_f707",
+      "from": "node_1461bd9d",
+      "to": "node_f40a389f",
+      "type": "references",
+      "strength": 0.38384472380968016,
+      "created_at": "2026-01-03T11:44:06.264636",
+      "explanation": "semantic::0.384"
+    },
+    {
+      "id": "edge_b8a7",
+      "from": "node_1461bd9d",
+      "to": "node_fd1dcdce",
+      "type": "references",
+      "strength": 0.5329260849268391,
+      "created_at": "2026-01-03T11:44:06.264636",
+      "explanation": "semantic::0.533"
+    },
+    {
+      "id": "edge_a851",
+      "from": "node_1461bd9d",
+      "to": "node_84c0c314",
+      "type": "references",
+      "strength": 0.4549370244283523,
+      "created_at": "2026-01-03T11:44:06.264636",
+      "explanation": "semantic::0.455"
+    },
+    {
+      "id": "edge_2fb3",
+      "from": "node_0ff81ebc",
+      "to": "node_48df2b26",
+      "type": "references",
+      "strength": 0.6878458691153084,
+      "created_at": "2026-01-03T11:44:34.382044",
+      "explanation": "semantic::0.688"
+    },
+    {
+      "id": "edge_34da",
+      "from": "node_0ff81ebc",
+      "to": "node_1461bd9d",
+      "type": "references",
+      "strength": 0.43049281263135436,
+      "created_at": "2026-01-03T11:44:34.382044",
+      "explanation": "semantic::0.430"
+    },
+    {
+      "id": "edge_eadd",
+      "from": "node_0ff81ebc",
+      "to": "node_4b1e230f",
+      "type": "references",
+      "strength": 0.6099376482284782,
+      "created_at": "2026-01-03T11:44:34.382044",
+      "explanation": "semantic::0.610"
+    },
+    {
+      "id": "edge_37f4",
+      "from": "node_0ff81ebc",
+      "to": "node_8fb8ee70",
+      "type": "references",
+      "strength": 0.5048708422694065,
+      "created_at": "2026-01-03T11:44:34.382044",
+      "explanation": "semantic::0.505"
+    },
+    {
+      "id": "edge_9a4c",
+      "from": "node_0ff81ebc",
+      "to": "node_bbd353ab",
+      "type": "references",
+      "strength": 0.3686846898935829,
+      "created_at": "2026-01-03T11:44:34.382044",
+      "explanation": "semantic::0.369"
+    },
+    {
+      "id": "edge_8aef",
+      "from": "node_0ff81ebc",
+      "to": "node_024b9735",
+      "type": "references",
+      "strength": 0.671423498195027,
+      "created_at": "2026-01-03T11:44:34.382044",
+      "explanation": "semantic::0.671"
+    },
+    {
+      "id": "edge_a0e0",
+      "from": "node_0ff81ebc",
+      "to": "node_66fcf56f",
+      "type": "references",
+      "strength": 0.5405478706082281,
+      "created_at": "2026-01-03T11:44:34.382044",
+      "explanation": "semantic::0.541"
+    },
+    {
+      "id": "edge_1a95",
+      "from": "node_0ff81ebc",
+      "to": "node_f40a389f",
+      "type": "references",
+      "strength": 0.6222472240105629,
+      "created_at": "2026-01-03T11:44:34.382044",
+      "explanation": "semantic::0.622"
+    },
+    {
+      "id": "edge_0e89",
+      "from": "node_0ff81ebc",
+      "to": "node_fd1dcdce",
+      "type": "references",
+      "strength": 0.5396999741294636,
+      "created_at": "2026-01-03T11:44:34.382044",
+      "explanation": "semantic::0.540"
+    },
+    {
+      "id": "edge_55cc",
+      "from": "node_0ff81ebc",
+      "to": "node_50c7b9fd",
+      "type": "references",
+      "strength": 0.39163859316343225,
+      "created_at": "2026-01-03T11:44:34.382044",
+      "explanation": "semantic::0.392"
+    },
+    {
+      "id": "edge_e773",
+      "from": "node_0ff81ebc",
+      "to": "node_e1366b50",
+      "type": "references",
+      "strength": 0.48196566095433896,
+      "created_at": "2026-01-03T11:44:34.382044",
+      "explanation": "semantic::0.482"
+    },
+    {
+      "id": "edge_7a4d",
+      "from": "node_4b1e230f",
+      "to": "node_1461bd9d",
+      "type": "references",
+      "strength": 0.6902484106937605,
+      "created_at": "2026-01-03T11:45:03.126202",
+      "explanation": "semantic::0.690"
+    },
+    {
+      "id": "edge_f35e",
+      "from": "node_4b1e230f",
+      "to": "node_0ff81ebc",
+      "type": "references",
+      "strength": 0.6099376482284782,
+      "created_at": "2026-01-03T11:45:03.126202",
+      "explanation": "semantic::0.610"
+    },
+    {
+      "id": "edge_563b",
+      "from": "node_4b1e230f",
+      "to": "node_48df2b26",
+      "type": "references",
+      "strength": 0.4784324298531802,
+      "created_at": "2026-01-03T11:45:03.126202",
+      "explanation": "semantic::0.478"
+    },
+    {
+      "id": "edge_94a9",
+      "from": "node_4b1e230f",
+      "to": "node_8fb8ee70",
+      "type": "references",
+      "strength": 0.3941159019596384,
+      "created_at": "2026-01-03T11:45:03.126202",
+      "explanation": "semantic::0.394"
+    },
+    {
+      "id": "edge_ceb8",
+      "from": "node_4b1e230f",
+      "to": "node_bbd353ab",
+      "type": "references",
+      "strength": 0.5462898236847106,
+      "created_at": "2026-01-03T11:45:03.126202",
+      "explanation": "semantic::0.546"
+    },
+    {
+      "id": "edge_9bc1",
+      "from": "node_4b1e230f",
+      "to": "node_024b9735",
+      "type": "references",
+      "strength": 0.4212610239864853,
+      "created_at": "2026-01-03T11:45:03.126202",
+      "explanation": "semantic::0.421"
+    },
+    {
+      "id": "edge_2c3d",
+      "from": "node_4b1e230f",
+      "to": "node_66fcf56f",
+      "type": "references",
+      "strength": 0.7390337887700691,
+      "created_at": "2026-01-03T11:45:03.126202",
+      "explanation": "semantic::0.739"
+    },
+    {
+      "id": "edge_b7b0",
+      "from": "node_4b1e230f",
+      "to": "node_f40a389f",
+      "type": "references",
+      "strength": 0.4472036904025297,
+      "created_at": "2026-01-03T11:45:03.126202",
+      "explanation": "semantic::0.447"
+    },
+    {
+      "id": "edge_6a90",
+      "from": "node_4b1e230f",
+      "to": "node_fd1dcdce",
+      "type": "references",
+      "strength": 0.6731651884122358,
+      "created_at": "2026-01-03T11:45:03.126202",
+      "explanation": "semantic::0.673"
+    },
+    {
+      "id": "edge_4fd1",
+      "from": "node_4b1e230f",
+      "to": "node_9aea723d",
+      "type": "references",
+      "strength": 0.5091102732795701,
+      "created_at": "2026-01-03T11:45:03.126202",
+      "explanation": "semantic::0.509"
+    },
+    {
+      "id": "edge_430e",
+      "from": "node_8fb8ee70",
+      "to": "node_48df2b26",
+      "type": "references",
+      "strength": 0.5404618015156788,
+      "created_at": "2026-01-03T11:45:34.430454",
+      "explanation": "semantic::0.540"
+    },
+    {
+      "id": "edge_4a99",
+      "from": "node_8fb8ee70",
+      "to": "node_0ff81ebc",
+      "type": "references",
+      "strength": 0.5048708422694065,
+      "created_at": "2026-01-03T11:45:34.430454",
+      "explanation": "semantic::0.505"
+    },
+    {
+      "id": "edge_5350",
+      "from": "node_8fb8ee70",
+      "to": "node_4b1e230f",
+      "type": "references",
+      "strength": 0.3941159019596384,
+      "created_at": "2026-01-03T11:45:34.430454",
+      "explanation": "semantic::0.394"
+    },
+    {
+      "id": "edge_64b4",
+      "from": "node_8fb8ee70",
+      "to": "node_1461bd9d",
+      "type": "references",
+      "strength": 0.3798740591120825,
+      "created_at": "2026-01-03T11:45:34.430454",
+      "explanation": "semantic::0.380"
+    },
+    {
+      "id": "edge_4eec",
+      "from": "node_8fb8ee70",
+      "to": "node_bbd353ab",
+      "type": "references",
+      "strength": 0.7628897776226926,
+      "created_at": "2026-01-03T11:45:34.430454",
+      "explanation": "semantic::0.763"
+    },
+    {
+      "id": "edge_b7c9",
+      "from": "node_8fb8ee70",
+      "to": "node_024b9735",
+      "type": "references",
+      "strength": 0.5350372080201552,
+      "created_at": "2026-01-03T11:45:34.430454",
+      "explanation": "semantic::0.535"
+    },
+    {
+      "id": "edge_c33a",
+      "from": "node_8fb8ee70",
+      "to": "node_66fcf56f",
+      "type": "references",
+      "strength": 0.37482624441599655,
+      "created_at": "2026-01-03T11:45:34.430454",
+      "explanation": "semantic::0.375"
+    },
+    {
+      "id": "edge_7d06",
+      "from": "node_8fb8ee70",
+      "to": "node_f40a389f",
+      "type": "references",
+      "strength": 0.6209962891535802,
+      "created_at": "2026-01-03T11:45:34.430454",
+      "explanation": "semantic::0.621"
+    },
+    {
+      "id": "edge_143f",
+      "from": "node_8fb8ee70",
+      "to": "node_fd1dcdce",
+      "type": "references",
+      "strength": 0.502799004959804,
+      "created_at": "2026-01-03T11:45:34.430454",
+      "explanation": "semantic::0.503"
+    },
+    {
+      "id": "edge_4599",
+      "from": "node_8fb8ee70",
+      "to": "node_50c7b9fd",
+      "type": "references",
+      "strength": 0.47164583808244553,
+      "created_at": "2026-01-03T11:45:34.430454",
+      "explanation": "semantic::0.472"
+    },
+    {
+      "id": "edge_1e22",
+      "from": "node_8fb8ee70",
+      "to": "node_84c0c314",
+      "type": "references",
+      "strength": 0.4493810702369163,
+      "created_at": "2026-01-03T11:45:34.430454",
+      "explanation": "semantic::0.449"
+    },
+    {
+      "id": "edge_c604",
+      "from": "node_8fb8ee70",
+      "to": "node_e1366b50",
+      "type": "references",
+      "strength": 0.5635038534873215,
+      "created_at": "2026-01-03T11:45:34.430454",
+      "explanation": "semantic::0.564"
+    },
+    {
+      "id": "edge_249f",
+      "from": "node_8fb8ee70",
+      "to": "node_9aea723d",
+      "type": "references",
+      "strength": 0.5339583214861576,
+      "created_at": "2026-01-03T11:45:34.430454",
+      "explanation": "semantic::0.534"
+    },
+    {
+      "id": "edge_c98d",
+      "from": "node_bbd353ab",
+      "to": "node_8fb8ee70",
+      "type": "references",
+      "strength": 0.7628897776226926,
+      "created_at": "2026-01-03T11:45:50.806427",
+      "explanation": "semantic::0.763"
+    },
+    {
+      "id": "edge_5e8c",
+      "from": "node_bbd353ab",
+      "to": "node_4b1e230f",
+      "type": "references",
+      "strength": 0.5462898236847106,
+      "created_at": "2026-01-03T11:45:50.806427",
+      "explanation": "semantic::0.546"
+    },
+    {
+      "id": "edge_4fa3",
+      "from": "node_bbd353ab",
+      "to": "node_1461bd9d",
+      "type": "references",
+      "strength": 0.45078304947513204,
+      "created_at": "2026-01-03T11:45:50.806427",
+      "explanation": "semantic::0.451"
+    },
+    {
+      "id": "edge_af71",
+      "from": "node_bbd353ab",
+      "to": "node_48df2b26",
+      "type": "references",
+      "strength": 0.3704173861490509,
+      "created_at": "2026-01-03T11:45:50.806427",
+      "explanation": "semantic::0.370"
+    },
+    {
+      "id": "edge_16a2",
+      "from": "node_bbd353ab",
+      "to": "node_0ff81ebc",
+      "type": "references",
+      "strength": 0.3686846898935829,
+      "created_at": "2026-01-03T11:45:50.806427",
+      "explanation": "semantic::0.369"
+    },
+    {
+      "id": "edge_bb85",
+      "from": "node_bbd353ab",
+      "to": "node_024b9735",
+      "type": "references",
+      "strength": 0.3921460326587526,
+      "created_at": "2026-01-03T11:45:50.806427",
+      "explanation": "semantic::0.392"
+    },
+    {
+      "id": "edge_3072",
+      "from": "node_bbd353ab",
+      "to": "node_66fcf56f",
+      "type": "references",
+      "strength": 0.4777478339938712,
+      "created_at": "2026-01-03T11:45:50.806427",
+      "explanation": "semantic::0.478"
+    },
+    {
+      "id": "edge_93e6",
+      "from": "node_bbd353ab",
+      "to": "node_f40a389f",
+      "type": "references",
+      "strength": 0.4792228713260718,
+      "created_at": "2026-01-03T11:45:50.806427",
+      "explanation": "semantic::0.479"
+    },
+    {
+      "id": "edge_b03f",
+      "from": "node_bbd353ab",
+      "to": "node_fd1dcdce",
+      "type": "references",
+      "strength": 0.6378126052693637,
+      "created_at": "2026-01-03T11:45:50.806427",
+      "explanation": "semantic::0.638"
+    },
+    {
+      "id": "edge_ac59",
+      "from": "node_bbd353ab",
+      "to": "node_84c0c314",
+      "type": "references",
+      "strength": 0.44384082386206625,
+      "created_at": "2026-01-03T11:45:50.806427",
+      "explanation": "semantic::0.444"
+    },
+    {
+      "id": "edge_ef03",
+      "from": "node_bbd353ab",
+      "to": "node_e1366b50",
+      "type": "references",
+      "strength": 0.45980790970447144,
+      "created_at": "2026-01-03T11:45:50.806427",
+      "explanation": "semantic::0.460"
+    },
+    {
+      "id": "edge_2957",
+      "from": "node_bbd353ab",
+      "to": "node_9aea723d",
+      "type": "references",
+      "strength": 0.6471717832528775,
+      "created_at": "2026-01-03T11:45:50.806427",
+      "explanation": "semantic::0.647"
+    },
+    {
+      "id": "edge_12e1",
+      "from": "node_024b9735",
+      "to": "node_0ff81ebc",
+      "type": "references",
+      "strength": 0.671423498195027,
+      "created_at": "2026-01-03T11:46:26.187902",
+      "explanation": "semantic::0.671"
+    },
+    {
+      "id": "edge_6a63",
+      "from": "node_024b9735",
+      "to": "node_48df2b26",
+      "type": "references",
+      "strength": 0.6417010054506135,
+      "created_at": "2026-01-03T11:46:26.187902",
+      "explanation": "semantic::0.642"
+    },
+    {
+      "id": "edge_b3fc",
+      "from": "node_024b9735",
+      "to": "node_8fb8ee70",
+      "type": "references",
+      "strength": 0.5350372080201552,
+      "created_at": "2026-01-03T11:46:26.187902",
+      "explanation": "semantic::0.535"
+    },
+    {
+      "id": "edge_7e92",
+      "from": "node_024b9735",
+      "to": "node_4b1e230f",
+      "type": "references",
+      "strength": 0.4212610239864853,
+      "created_at": "2026-01-03T11:46:26.187902",
+      "explanation": "semantic::0.421"
+    },
+    {
+      "id": "edge_6423",
+      "from": "node_024b9735",
+      "to": "node_1461bd9d",
+      "type": "references",
+      "strength": 0.40271710771528596,
+      "created_at": "2026-01-03T11:46:26.187902",
+      "explanation": "semantic::0.403"
+    },
+    {
+      "id": "edge_d29b",
+      "from": "node_024b9735",
+      "to": "node_bbd353ab",
+      "type": "references",
+      "strength": 0.3921460326587526,
+      "created_at": "2026-01-03T11:46:26.187902",
+      "explanation": "semantic::0.392"
+    },
+    {
+      "id": "edge_7689",
+      "from": "node_024b9735",
+      "to": "node_66fcf56f",
+      "type": "references",
+      "strength": 0.5724658680720772,
+      "created_at": "2026-01-03T11:46:26.187902",
+      "explanation": "semantic::0.572"
+    },
+    {
+      "id": "edge_c99d",
+      "from": "node_024b9735",
+      "to": "node_f40a389f",
+      "type": "references",
+      "strength": 0.597126630643134,
+      "created_at": "2026-01-03T11:46:26.187902",
+      "explanation": "semantic::0.597"
+    },
+    {
+      "id": "edge_850d",
+      "from": "node_024b9735",
+      "to": "node_fd1dcdce",
+      "type": "references",
+      "strength": 0.5052272436660008,
+      "created_at": "2026-01-03T11:46:26.187902",
+      "explanation": "semantic::0.505"
+    },
+    {
+      "id": "edge_76cf",
+      "from": "node_024b9735",
+      "to": "node_50c7b9fd",
+      "type": "references",
+      "strength": 0.4865347030817195,
+      "created_at": "2026-01-03T11:46:26.187902",
+      "explanation": "semantic::0.487"
+    },
+    {
+      "id": "edge_ad18",
+      "from": "node_024b9735",
+      "to": "node_84c0c314",
+      "type": "references",
+      "strength": 0.446212176831013,
+      "created_at": "2026-01-03T11:46:26.187902",
+      "explanation": "semantic::0.446"
+    },
+    {
+      "id": "edge_2bee",
+      "from": "node_024b9735",
+      "to": "node_e1366b50",
+      "type": "references",
+      "strength": 0.5467806311675644,
+      "created_at": "2026-01-03T11:46:26.187902",
+      "explanation": "semantic::0.547"
+    },
+    {
+      "id": "edge_fd40",
+      "from": "node_66fcf56f",
+      "to": "node_4b1e230f",
+      "type": "references",
+      "strength": 0.7390337887700691,
+      "created_at": "2026-01-03T11:46:47.191061",
+      "explanation": "semantic::0.739"
+    },
+    {
+      "id": "edge_09af",
+      "from": "node_66fcf56f",
+      "to": "node_1461bd9d",
+      "type": "references",
+      "strength": 0.6023775209460258,
+      "created_at": "2026-01-03T11:46:47.191061",
+      "explanation": "semantic::0.602"
+    },
+    {
+      "id": "edge_3784",
+      "from": "node_66fcf56f",
+      "to": "node_024b9735",
+      "type": "references",
+      "strength": 0.5724658680720772,
+      "created_at": "2026-01-03T11:46:47.191061",
+      "explanation": "semantic::0.572"
+    },
+    {
+      "id": "edge_9bdf",
+      "from": "node_66fcf56f",
+      "to": "node_0ff81ebc",
+      "type": "references",
+      "strength": 0.5405478706082281,
+      "created_at": "2026-01-03T11:46:47.191061",
+      "explanation": "semantic::0.541"
+    },
+    {
+      "id": "edge_3a24",
+      "from": "node_66fcf56f",
+      "to": "node_bbd353ab",
+      "type": "references",
+      "strength": 0.4777478339938712,
+      "created_at": "2026-01-03T11:46:47.191061",
+      "explanation": "semantic::0.478"
+    },
+    {
+      "id": "edge_4755",
+      "from": "node_66fcf56f",
+      "to": "node_48df2b26",
+      "type": "references",
+      "strength": 0.4640978527043988,
+      "created_at": "2026-01-03T11:46:47.191061",
+      "explanation": "semantic::0.464"
+    },
+    {
+      "id": "edge_4ee2",
+      "from": "node_66fcf56f",
+      "to": "node_8fb8ee70",
+      "type": "references",
+      "strength": 0.37482624441599655,
+      "created_at": "2026-01-03T11:46:47.191061",
+      "explanation": "semantic::0.375"
+    },
+    {
+      "id": "edge_3659",
+      "from": "node_66fcf56f",
+      "to": "node_f40a389f",
+      "type": "references",
+      "strength": 0.44166078655976454,
+      "created_at": "2026-01-03T11:46:47.191061",
+      "explanation": "semantic::0.442"
+    },
+    {
+      "id": "edge_9c0d",
+      "from": "node_66fcf56f",
+      "to": "node_fd1dcdce",
+      "type": "references",
+      "strength": 0.6700008922914069,
+      "created_at": "2026-01-03T11:46:47.191061",
+      "explanation": "semantic::0.670"
+    },
+    {
+      "id": "edge_a9cd",
+      "from": "node_66fcf56f",
+      "to": "node_50c7b9fd",
+      "type": "references",
+      "strength": 0.38045548673331636,
+      "created_at": "2026-01-03T11:46:47.191061",
+      "explanation": "semantic::0.380"
+    },
+    {
+      "id": "edge_19a7",
+      "from": "node_66fcf56f",
+      "to": "node_84c0c314",
+      "type": "references",
+      "strength": 0.49783777296063364,
+      "created_at": "2026-01-03T11:46:47.191061",
+      "explanation": "semantic::0.498"
+    },
+    {
+      "id": "edge_2c15",
+      "from": "node_66fcf56f",
+      "to": "node_9aea723d",
+      "type": "references",
+      "strength": 0.4759972837962421,
+      "created_at": "2026-01-03T11:46:47.191061",
+      "explanation": "semantic::0.476"
+    },
+    {
+      "id": "edge_b9a0",
+      "from": "node_f40a389f",
+      "to": "node_0ff81ebc",
+      "type": "references",
+      "strength": 0.6222472240105629,
+      "created_at": "2026-01-03T11:47:26.825543",
+      "explanation": "semantic::0.622"
+    },
+    {
+      "id": "edge_0a07",
+      "from": "node_f40a389f",
+      "to": "node_8fb8ee70",
+      "type": "references",
+      "strength": 0.6209962891535802,
+      "created_at": "2026-01-03T11:47:26.825543",
+      "explanation": "semantic::0.621"
+    },
+    {
+      "id": "edge_66fa",
+      "from": "node_f40a389f",
+      "to": "node_48df2b26",
+      "type": "references",
+      "strength": 0.6073647335190605,
+      "created_at": "2026-01-03T11:47:26.825543",
+      "explanation": "semantic::0.607"
+    },
+    {
+      "id": "edge_b325",
+      "from": "node_f40a389f",
+      "to": "node_024b9735",
+      "type": "references",
+      "strength": 0.597126630643134,
+      "created_at": "2026-01-03T11:47:26.825543",
+      "explanation": "semantic::0.597"
+    },
+    {
+      "id": "edge_46b0",
+      "from": "node_f40a389f",
+      "to": "node_bbd353ab",
+      "type": "references",
+      "strength": 0.4792228713260718,
+      "created_at": "2026-01-03T11:47:26.825543",
+      "explanation": "semantic::0.479"
+    },
+    {
+      "id": "edge_bd01",
+      "from": "node_f40a389f",
+      "to": "node_4b1e230f",
+      "type": "references",
+      "strength": 0.4472036904025297,
+      "created_at": "2026-01-03T11:47:26.825543",
+      "explanation": "semantic::0.447"
+    },
+    {
+      "id": "edge_5a5f",
+      "from": "node_f40a389f",
+      "to": "node_66fcf56f",
+      "type": "references",
+      "strength": 0.44166078655976454,
+      "created_at": "2026-01-03T11:47:26.825543",
+      "explanation": "semantic::0.442"
+    },
+    {
+      "id": "edge_33cf",
+      "from": "node_f40a389f",
+      "to": "node_1461bd9d",
+      "type": "references",
+      "strength": 0.38384472380968016,
+      "created_at": "2026-01-03T11:47:26.825543",
+      "explanation": "semantic::0.384"
+    },
+    {
+      "id": "edge_74c7",
+      "from": "node_f40a389f",
+      "to": "node_fd1dcdce",
+      "type": "references",
+      "strength": 0.7525677856275498,
+      "created_at": "2026-01-03T11:47:26.825543",
+      "explanation": "semantic::0.753"
+    },
+    {
+      "id": "edge_0a3c",
+      "from": "node_f40a389f",
+      "to": "node_50c7b9fd",
+      "type": "references",
+      "strength": 0.470574650572694,
+      "created_at": "2026-01-03T11:47:26.825543",
+      "explanation": "semantic::0.471"
+    },
+    {
+      "id": "edge_d8f0",
+      "from": "node_f40a389f",
+      "to": "node_84c0c314",
+      "type": "references",
+      "strength": 0.4683680727411068,
+      "created_at": "2026-01-03T11:47:26.825543",
+      "explanation": "semantic::0.468"
+    },
+    {
+      "id": "edge_8c6c",
+      "from": "node_f40a389f",
+      "to": "node_e1366b50",
+      "type": "references",
+      "strength": 0.5107249104530492,
+      "created_at": "2026-01-03T11:47:26.825543",
+      "explanation": "semantic::0.511"
+    },
+    {
+      "id": "edge_725f",
+      "from": "node_f40a389f",
+      "to": "node_9aea723d",
+      "type": "references",
+      "strength": 0.4886900964141147,
+      "created_at": "2026-01-03T11:47:26.825543",
+      "explanation": "semantic::0.489"
+    },
+    {
+      "id": "edge_5b2a",
+      "from": "node_fd1dcdce",
+      "to": "node_f40a389f",
+      "type": "references",
+      "strength": 0.7525677856275498,
+      "created_at": "2026-01-03T11:47:46.760135",
+      "explanation": "semantic::0.753"
+    },
+    {
+      "id": "edge_b8fa",
+      "from": "node_fd1dcdce",
+      "to": "node_4b1e230f",
+      "type": "references",
+      "strength": 0.6731651884122358,
+      "created_at": "2026-01-03T11:47:46.760135",
+      "explanation": "semantic::0.673"
+    },
+    {
+      "id": "edge_5cad",
+      "from": "node_fd1dcdce",
+      "to": "node_66fcf56f",
+      "type": "references",
+      "strength": 0.6700008922914069,
+      "created_at": "2026-01-03T11:47:46.760135",
+      "explanation": "semantic::0.670"
+    },
+    {
+      "id": "edge_c95e",
+      "from": "node_fd1dcdce",
+      "to": "node_bbd353ab",
+      "type": "references",
+      "strength": 0.6378126052693637,
+      "created_at": "2026-01-03T11:47:46.760135",
+      "explanation": "semantic::0.638"
+    },
+    {
+      "id": "edge_5166",
+      "from": "node_fd1dcdce",
+      "to": "node_0ff81ebc",
+      "type": "references",
+      "strength": 0.5396999741294636,
+      "created_at": "2026-01-03T11:47:46.760135",
+      "explanation": "semantic::0.540"
+    },
+    {
+      "id": "edge_1379",
+      "from": "node_fd1dcdce",
+      "to": "node_1461bd9d",
+      "type": "references",
+      "strength": 0.5329260849268391,
+      "created_at": "2026-01-03T11:47:46.760135",
+      "explanation": "semantic::0.533"
+    },
+    {
+      "id": "edge_b511",
+      "from": "node_fd1dcdce",
+      "to": "node_024b9735",
+      "type": "references",
+      "strength": 0.5052272436660008,
+      "created_at": "2026-01-03T11:47:46.760135",
+      "explanation": "semantic::0.505"
+    },
+    {
+      "id": "edge_0b8e",
+      "from": "node_fd1dcdce",
+      "to": "node_8fb8ee70",
+      "type": "references",
+      "strength": 0.502799004959804,
+      "created_at": "2026-01-03T11:47:46.760135",
+      "explanation": "semantic::0.503"
+    },
+    {
+      "id": "edge_5238",
+      "from": "node_fd1dcdce",
+      "to": "node_50c7b9fd",
+      "type": "references",
+      "strength": 0.40031674696733965,
+      "created_at": "2026-01-03T11:47:46.760135",
+      "explanation": "semantic::0.400"
+    },
+    {
+      "id": "edge_dbae",
+      "from": "node_fd1dcdce",
+      "to": "node_84c0c314",
+      "type": "references",
+      "strength": 0.5127050449683088,
+      "created_at": "2026-01-03T11:47:46.760135",
+      "explanation": "semantic::0.513"
+    },
+    {
+      "id": "edge_cb75",
+      "from": "node_fd1dcdce",
+      "to": "node_9aea723d",
+      "type": "references",
+      "strength": 0.586127225901918,
+      "created_at": "2026-01-03T11:47:46.760135",
+      "explanation": "semantic::0.586"
+    },
+    {
+      "id": "edge_2588",
+      "from": "node_50c7b9fd",
+      "to": "node_024b9735",
+      "type": "references",
+      "strength": 0.4865347030817195,
+      "created_at": "2026-01-03T11:48:29.584583",
+      "explanation": "semantic::0.487"
+    },
+    {
+      "id": "edge_7af1",
+      "from": "node_50c7b9fd",
+      "to": "node_8fb8ee70",
+      "type": "references",
+      "strength": 0.47164583808244553,
+      "created_at": "2026-01-03T11:48:29.584583",
+      "explanation": "semantic::0.472"
+    },
+    {
+      "id": "edge_2816",
+      "from": "node_50c7b9fd",
+      "to": "node_f40a389f",
+      "type": "references",
+      "strength": 0.470574650572694,
+      "created_at": "2026-01-03T11:48:29.584583",
+      "explanation": "semantic::0.471"
+    },
+    {
+      "id": "edge_7fa5",
+      "from": "node_50c7b9fd",
+      "to": "node_48df2b26",
+      "type": "references",
+      "strength": 0.44662614696177116,
+      "created_at": "2026-01-03T11:48:29.584583",
+      "explanation": "semantic::0.447"
+    },
+    {
+      "id": "edge_894e",
+      "from": "node_50c7b9fd",
+      "to": "node_fd1dcdce",
+      "type": "references",
+      "strength": 0.40031674696733965,
+      "created_at": "2026-01-03T11:48:29.584583",
+      "explanation": "semantic::0.400"
+    },
+    {
+      "id": "edge_6916",
+      "from": "node_50c7b9fd",
+      "to": "node_0ff81ebc",
+      "type": "references",
+      "strength": 0.39163859316343225,
+      "created_at": "2026-01-03T11:48:29.584583",
+      "explanation": "semantic::0.392"
+    },
+    {
+      "id": "edge_217a",
+      "from": "node_50c7b9fd",
+      "to": "node_66fcf56f",
+      "type": "references",
+      "strength": 0.38045548673331636,
+      "created_at": "2026-01-03T11:48:29.584583",
+      "explanation": "semantic::0.380"
+    },
+    {
+      "id": "edge_5117",
+      "from": "node_50c7b9fd",
+      "to": "node_84c0c314",
+      "type": "references",
+      "strength": 0.703797314768922,
+      "created_at": "2026-01-03T11:48:29.584583",
+      "explanation": "semantic::0.704"
+    },
+    {
+      "id": "edge_52e6",
+      "from": "node_50c7b9fd",
+      "to": "node_e1366b50",
+      "type": "references",
+      "strength": 0.504618867175412,
+      "created_at": "2026-01-03T11:48:29.584583",
+      "explanation": "semantic::0.505"
+    },
+    {
+      "id": "edge_0f91",
+      "from": "node_84c0c314",
+      "to": "node_50c7b9fd",
+      "type": "references",
+      "strength": 0.703797314768922,
+      "created_at": "2026-01-03T11:48:52.993585",
+      "explanation": "semantic::0.704"
+    },
+    {
+      "id": "edge_0932",
+      "from": "node_84c0c314",
+      "to": "node_fd1dcdce",
+      "type": "references",
+      "strength": 0.5127050449683088,
+      "created_at": "2026-01-03T11:48:52.993585",
+      "explanation": "semantic::0.513"
+    },
+    {
+      "id": "edge_0aeb",
+      "from": "node_84c0c314",
+      "to": "node_66fcf56f",
+      "type": "references",
+      "strength": 0.49783777296063364,
+      "created_at": "2026-01-03T11:48:52.993585",
+      "explanation": "semantic::0.498"
+    },
+    {
+      "id": "edge_40ba",
+      "from": "node_84c0c314",
+      "to": "node_f40a389f",
+      "type": "references",
+      "strength": 0.4683680727411068,
+      "created_at": "2026-01-03T11:48:52.993585",
+      "explanation": "semantic::0.468"
+    },
+    {
+      "id": "edge_363e",
+      "from": "node_84c0c314",
+      "to": "node_1461bd9d",
+      "type": "references",
+      "strength": 0.4549370244283523,
+      "created_at": "2026-01-03T11:48:52.993585",
+      "explanation": "semantic::0.455"
+    },
+    {
+      "id": "edge_ab03",
+      "from": "node_84c0c314",
+      "to": "node_8fb8ee70",
+      "type": "references",
+      "strength": 0.4493810702369163,
+      "created_at": "2026-01-03T11:48:52.993585",
+      "explanation": "semantic::0.449"
+    },
+    {
+      "id": "edge_8309",
+      "from": "node_84c0c314",
+      "to": "node_024b9735",
+      "type": "references",
+      "strength": 0.446212176831013,
+      "created_at": "2026-01-03T11:48:52.993585",
+      "explanation": "semantic::0.446"
+    },
+    {
+      "id": "edge_1a05",
+      "from": "node_84c0c314",
+      "to": "node_bbd353ab",
+      "type": "references",
+      "strength": 0.44384082386206625,
+      "created_at": "2026-01-03T11:48:52.993585",
+      "explanation": "semantic::0.444"
+    },
+    {
+      "id": "edge_5c1a",
+      "from": "node_84c0c314",
+      "to": "node_e1366b50",
+      "type": "references",
+      "strength": 0.5155356699860772,
+      "created_at": "2026-01-03T11:48:52.993585",
+      "explanation": "semantic::0.516"
+    },
+    {
+      "id": "edge_1bc2",
+      "from": "node_84c0c314",
+      "to": "node_9aea723d",
+      "type": "references",
+      "strength": 0.6420558752239828,
+      "created_at": "2026-01-03T11:48:52.993585",
+      "explanation": "semantic::0.642"
+    },
+    {
+      "id": "edge_2587",
+      "from": "node_e1366b50",
+      "to": "node_8fb8ee70",
+      "type": "references",
+      "strength": 0.5635038534873215,
+      "created_at": "2026-01-03T11:49:30.373194",
+      "explanation": "semantic::0.564"
+    },
+    {
+      "id": "edge_af26",
+      "from": "node_e1366b50",
+      "to": "node_024b9735",
+      "type": "references",
+      "strength": 0.5467806311675644,
+      "created_at": "2026-01-03T11:49:30.373194",
+      "explanation": "semantic::0.547"
+    },
+    {
+      "id": "edge_a896",
+      "from": "node_e1366b50",
+      "to": "node_48df2b26",
+      "type": "references",
+      "strength": 0.5268636207660621,
+      "created_at": "2026-01-03T11:49:30.373194",
+      "explanation": "semantic::0.527"
+    },
+    {
+      "id": "edge_2f28",
+      "from": "node_e1366b50",
+      "to": "node_84c0c314",
+      "type": "references",
+      "strength": 0.5155356699860772,
+      "created_at": "2026-01-03T11:49:30.373194",
+      "explanation": "semantic::0.516"
+    },
+    {
+      "id": "edge_7a44",
+      "from": "node_e1366b50",
+      "to": "node_f40a389f",
+      "type": "references",
+      "strength": 0.5107249104530492,
+      "created_at": "2026-01-03T11:49:30.373194",
+      "explanation": "semantic::0.511"
+    },
+    {
+      "id": "edge_9e97",
+      "from": "node_e1366b50",
+      "to": "node_50c7b9fd",
+      "type": "references",
+      "strength": 0.504618867175412,
+      "created_at": "2026-01-03T11:49:30.373194",
+      "explanation": "semantic::0.505"
+    },
+    {
+      "id": "edge_6592",
+      "from": "node_e1366b50",
+      "to": "node_0ff81ebc",
+      "type": "references",
+      "strength": 0.48196566095433896,
+      "created_at": "2026-01-03T11:49:30.373194",
+      "explanation": "semantic::0.482"
+    },
+    {
+      "id": "edge_862d",
+      "from": "node_e1366b50",
+      "to": "node_bbd353ab",
+      "type": "references",
+      "strength": 0.45980790970447144,
+      "created_at": "2026-01-03T11:49:30.373194",
+      "explanation": "semantic::0.460"
+    },
+    {
+      "id": "edge_f8d2",
+      "from": "node_e1366b50",
+      "to": "node_9aea723d",
+      "type": "references",
+      "strength": 0.5568910953719344,
+      "created_at": "2026-01-03T11:49:30.373194",
+      "explanation": "semantic::0.557"
+    },
+    {
+      "id": "edge_8f3c",
+      "from": "node_9aea723d",
+      "to": "node_bbd353ab",
+      "type": "references",
+      "strength": 0.6471717832528775,
+      "created_at": "2026-01-03T11:49:47.621967",
+      "explanation": "semantic::0.647"
+    },
+    {
+      "id": "edge_313f",
+      "from": "node_9aea723d",
+      "to": "node_84c0c314",
+      "type": "references",
+      "strength": 0.6420558752239828,
+      "created_at": "2026-01-03T11:49:47.621967",
+      "explanation": "semantic::0.642"
+    },
+    {
+      "id": "edge_041a",
+      "from": "node_9aea723d",
+      "to": "node_fd1dcdce",
+      "type": "references",
+      "strength": 0.586127225901918,
+      "created_at": "2026-01-03T11:49:47.621967",
+      "explanation": "semantic::0.586"
+    },
+    {
+      "id": "edge_be35",
+      "from": "node_9aea723d",
+      "to": "node_e1366b50",
+      "type": "references",
+      "strength": 0.5568910953719344,
+      "created_at": "2026-01-03T11:49:47.621967",
+      "explanation": "semantic::0.557"
+    },
+    {
+      "id": "edge_d3e8",
+      "from": "node_9aea723d",
+      "to": "node_8fb8ee70",
+      "type": "references",
+      "strength": 0.5339583214861576,
+      "created_at": "2026-01-03T11:49:47.621967",
+      "explanation": "semantic::0.534"
+    },
+    {
+      "id": "edge_957c",
+      "from": "node_9aea723d",
+      "to": "node_4b1e230f",
+      "type": "references",
+      "strength": 0.5091102732795701,
+      "created_at": "2026-01-03T11:49:47.621967",
+      "explanation": "semantic::0.509"
+    },
+    {
+      "id": "edge_7271",
+      "from": "node_9aea723d",
+      "to": "node_f40a389f",
+      "type": "references",
+      "strength": 0.4886900964141147,
+      "created_at": "2026-01-03T11:49:47.621967",
+      "explanation": "semantic::0.489"
+    },
+    {
+      "id": "edge_5ab5",
+      "from": "node_9aea723d",
+      "to": "node_66fcf56f",
+      "type": "references",
+      "strength": 0.4759972837962421,
+      "created_at": "2026-01-03T11:49:47.621967",
+      "explanation": "semantic::0.476"
+    },
+    {
+      "id": "edge_2b1b",
+      "from": "node_d3bf13d1",
+      "to": "node_3fa7",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235183Z",
+      "explanation": "'cloud' violates constraint 'on-premise only'"
+    },
+    {
+      "id": "edge_1590",
+      "from": "node_2845c5df",
+      "to": "node_3fa7",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235192Z",
+      "explanation": "'cloud' violates constraint 'on-premise only'"
+    },
+    {
+      "id": "edge_cebb",
+      "from": "node_3520a032",
+      "to": "node_3fa7",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235199Z",
+      "explanation": "'cloud' violates constraint 'on-premise only'"
+    },
+    {
+      "id": "edge_64b7",
+      "from": "node_cb5c1a0f",
+      "to": "node_3fa7",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235212Z",
+      "explanation": "'cloud' violates constraint 'on-premise only'"
+    },
+    {
+      "id": "edge_fa16",
+      "from": "node_1461bd9d",
+      "to": "node_3fa7",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235244Z",
+      "explanation": "'saas' violates constraint 'on-premise only'"
+    },
+    {
+      "id": "edge_8a46",
+      "from": "node_4b1e230f",
+      "to": "node_3fa7",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235258Z",
+      "explanation": "'saas' violates constraint 'on-premise only'"
+    },
+    {
+      "id": "edge_5205",
+      "from": "node_66fcf56f",
+      "to": "node_3fa7",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235274Z",
+      "explanation": "'saas' violates constraint 'on-premise only'"
+    },
+    {
+      "id": "edge_35b7",
+      "from": "node_d3bf13d1",
+      "to": "node_7056",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235296Z",
+      "explanation": "'cloud' violates constraint 'no cloud'"
+    },
+    {
+      "id": "edge_06b1",
+      "from": "node_2845c5df",
+      "to": "node_7056",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235301Z",
+      "explanation": "'cloud' violates constraint 'no cloud'"
+    },
+    {
+      "id": "edge_a7da",
+      "from": "node_3520a032",
+      "to": "node_7056",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235307Z",
+      "explanation": "'cloud' violates constraint 'no cloud'"
+    },
+    {
+      "id": "edge_925d",
+      "from": "node_cb5c1a0f",
+      "to": "node_7056",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235316Z",
+      "explanation": "'cloud' violates constraint 'no cloud'"
+    },
+    {
+      "id": "edge_dc84",
+      "from": "node_1461bd9d",
+      "to": "node_7056",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235335Z",
+      "explanation": "'saas' violates constraint 'no cloud'"
+    },
+    {
+      "id": "edge_0905",
+      "from": "node_4b1e230f",
+      "to": "node_7056",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235345Z",
+      "explanation": "'saas' violates constraint 'no cloud'"
+    },
+    {
+      "id": "edge_b0b9",
+      "from": "node_66fcf56f",
+      "to": "node_7056",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235364Z",
+      "explanation": "'saas' violates constraint 'no cloud'"
+    },
+    {
+      "id": "edge_f911",
+      "from": "node_94354525",
+      "to": "node_c03b",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235386Z",
+      "explanation": "'funding' violates constraint 'no external funding'"
+    },
+    {
+      "id": "edge_5023",
+      "from": "node_3520a032",
+      "to": "node_c03b",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235403Z",
+      "explanation": "'funding' violates constraint 'no external funding'"
+    },
+    {
+      "id": "edge_44b8",
+      "from": "node_cb5c1a0f",
+      "to": "node_c03b",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235412Z",
+      "explanation": "'vc' violates constraint 'no external funding'"
+    },
+    {
+      "id": "edge_8d73",
+      "from": "node_fc971618",
+      "to": "node_c03b",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235417Z",
+      "explanation": "'investor' violates constraint 'no external funding'"
+    },
+    {
+      "id": "edge_2281",
+      "from": "node_d57dbb5e",
+      "to": "node_c03b",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235424Z",
+      "explanation": "'vc' violates constraint 'no external funding'"
+    },
+    {
+      "id": "edge_0f38",
+      "from": "node_4b1e230f",
+      "to": "node_c03b",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235439Z",
+      "explanation": "'investor' violates constraint 'no external funding'"
+    },
+    {
+      "id": "edge_60da",
+      "from": "node_66fcf56f",
+      "to": "node_c03b",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235457Z",
+      "explanation": "'investor' violates constraint 'no external funding'"
+    },
+    {
+      "id": "edge_3679",
+      "from": "node_f40a389f",
+      "to": "node_c03b",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235461Z",
+      "explanation": "'investor' violates constraint 'no external funding'"
+    },
+    {
+      "id": "edge_d601",
+      "from": "node_fd1dcdce",
+      "to": "node_c03b",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235472Z",
+      "explanation": "'investor' violates constraint 'no external funding'"
+    },
+    {
+      "id": "edge_ffba",
+      "from": "node_2845c5df",
+      "to": "node_43be",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235485Z",
+      "explanation": "'consumer' violates constraint 'enterprise customers only'"
+    },
+    {
+      "id": "edge_4bd0",
+      "from": "node_3520a032",
+      "to": "node_43be",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235490Z",
+      "explanation": "'consumer' violates constraint 'enterprise customers only'"
+    },
+    {
+      "id": "edge_22e2",
+      "from": "node_cb5c1a0f",
+      "to": "node_43be",
+      "type": "conflicts",
+      "strength": 0.9,
+      "created_at": "2026-01-03T11:57:29.235500Z",
+      "explanation": "'consumer' violates constraint 'enterprise customers only'"
+    }
+  ],
+  "metadata": {
+    "total_nodes": 34,
+    "total_edges": 234,
+    "node_type_counts": {
+      "user_state": 10,
+      "amem": 0,
+      "zettel": 24
+    },
+    "edge_type_counts": {
+      "references": 208,
+      "conflicts": 26,
+      "derives": 0,
+      "supports": 0,
+      "overrides": 0
+    },
+    "last_updated": "2026-01-03T11:57:29.235615Z",
+    "active_conflicts": 26
+  }
+}

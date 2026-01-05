@@ -18,11 +18,11 @@ class Config:
     CHUNK_OVERLAP = 200
     
     # Embedding Settings
-    EMBEDDING_MODEL = "text-embedding-004"
+    EMBEDDING_MODEL = "embeddinggemma:latest"
     EMBEDDING_DIMENSION = 768
     
     # LLM Settings
-    GEMINI_MODEL = "gemini-2.5-flash"
+    GEMINI_MODEL = "gpt-oss:20b-cloud"
     
     # Memory Settings
     MAX_MEMORY_RETRIEVAL = 5

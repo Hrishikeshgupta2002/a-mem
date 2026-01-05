@@ -3,6 +3,8 @@ from typing import List, Optional, Dict, Any
 from pydantic import BaseModel, Field
 import uuid
 
+from schemas.base_note import BaseMemoryNote, BaseNoteMetadata
+
 
 class NoteLinks(BaseModel):
     """Links between memory notes using Zettelkasten approach"""
@@ -25,30 +27,23 @@ class NoteLinks(BaseModel):
         ]
 
 
-class NoteMetadata(BaseModel):
-    """Rich metadata for memory notes following Zettelkasten principles"""
+class NoteMetadata(BaseNoteMetadata):
+    """Rich metadata for memory notes"""
     # Core Zettelkasten fields
     tags: List[str] = Field(default_factory=list, description="Categorical tags")
     keywords: List[str] = Field(default_factory=list, description="Key terms and concepts")
     context: str = Field(description="Contextual summary of the note")
     
-    # Astrological metadata
-    astrological_topics: List[str] = Field(default_factory=list, description="Vedic astrology concepts")
-    sanskrit_terms: List[str] = Field(default_factory=list, description="Sanskrit terminology")
-    birth_chart_elements: List[str] = Field(default_factory=list, description="Chart elements discussed")
-    
-    # Conversation context
+    # Generic Conversation context
     question_type: Optional[str] = Field(default=None, description="Type of question answered")
     user_intent: Optional[str] = Field(default=None, description="Detected user intention")
     emotional_tone: Optional[str] = Field(default=None, description="Emotional context")
     
     # Evolution tracking
     insight_level: str = Field(default="basic", description="Depth of insight (basic/intermediate/advanced)")
-    has_remedies: bool = Field(default=False, description="Contains recommended remedies")
-    references_past: bool = Field(default=False, description="References previous consultations")
 
 
-class MemoryNote(BaseModel):
+class MemoryNote(BaseMemoryNote):
     """Atomic memory note following Zettelkasten methodology"""
     # Core identification
     note_id: str = Field(default_factory=lambda: str(uuid.uuid4()))
@@ -92,15 +87,10 @@ class MemoryNote(BaseModel):
             "tags": self.metadata.tags,
             "keywords": self.metadata.keywords,
             "context": self.metadata.context,
-            "astrological_topics": self.metadata.astrological_topics,
-            "sanskrit_terms": self.metadata.sanskrit_terms,
-            "birth_chart_elements": self.metadata.birth_chart_elements,
             "question_type": self.metadata.question_type,
             "user_intent": self.metadata.user_intent,
             "emotional_tone": self.metadata.emotional_tone,
             "insight_level": self.metadata.insight_level,
-            "has_remedies": self.metadata.has_remedies,
-            "references_past": self.metadata.references_past,
             "embedding": self.embedding,
             "embedding_model": self.embedding_model,
             "linked_note_ids": self.links.linked_note_ids,
@@ -122,15 +112,10 @@ class MemoryNote(BaseModel):
             tags=data.get("tags", []),
             keywords=data.get("keywords", []),
             context=data.get("context", ""),
-            astrological_topics=data.get("astrological_topics", []),
-            sanskrit_terms=data.get("sanskrit_terms", []),
-            birth_chart_elements=data.get("birth_chart_elements", []),
             question_type=data.get("question_type"),
             user_intent=data.get("user_intent"),
             emotional_tone=data.get("emotional_tone"),
             insight_level=data.get("insight_level", "basic"),
-            has_remedies=data.get("has_remedies", False),
-            references_past=data.get("references_past", False)
         )
         
         # Reconstruct links

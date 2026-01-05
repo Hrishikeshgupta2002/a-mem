@@ -3,7 +3,7 @@ Prompt templates for the Astrological Agent
 """
 
 from typing import List, Dict, Any
-from memory.models import MemoryNote
+from schemas.memory_note import MemoryNote
 
 
 class AstrologicalPrompts:

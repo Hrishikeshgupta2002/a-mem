@@ -1,21 +1,29 @@
-"""
-Astrological Agent Memory Module
+"""A-MEM: graph-based long-term memory for agentic workflows."""
 
-This module provides persistent memory capabilities for the astrological agent,
-including vector storage, retrieval, and memory evolution features.
-"""
-
-from .models import MemoryNote, MemoryMetadata
-from .memory_manager import MemoryManager
-from .store import ChromaVectorStore
+from .config import CONFIG
 from .embeddings import EmbeddingService
-from .gemini_service import GeminiService
+from .llm_service import LlmMemoryService
+from .memory_manager import MemoryManager
+from .models import (
+    MemoryConnection,
+    MemoryEvolutionUpdate,
+    MemoryNote,
+    MemorySearchResult,
+    NoteLinks,
+    NoteMetadata,
+)
+from .store import ChromaVectorStore
 
 __all__ = [
-    "MemoryNote",
-    "MemoryMetadata", 
-    "MemoryManager",
+    "CONFIG",
     "ChromaVectorStore",
     "EmbeddingService",
-    "GeminiService"
-] 
+    "GeminiMemoryService",
+    "MemoryConnection",
+    "MemoryEvolutionUpdate",
+    "MemoryManager",
+    "MemoryNote",
+    "MemorySearchResult",
+    "NoteLinks",
+    "NoteMetadata",
+]

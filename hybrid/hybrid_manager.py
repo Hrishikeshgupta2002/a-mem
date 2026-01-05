@@ -2,13 +2,19 @@ import logging
 from typing import Dict, List, Optional, Any
 from datetime import datetime
 
-from langchain.schema import BaseMessage, HumanMessage, AIMessage, SystemMessage
-from langchain.memory import ConversationSummaryBufferMemory
+from langchain_core.messages import BaseMessage, HumanMessage, AIMessage, SystemMessage
+# Note: ConversationSummaryBufferMemory removed - using simple conversation chain without memory
+# from langchain.memory import ConversationSummaryBufferMemory  # Not available in current langchain version
 from langchain_google_genai import ChatGoogleGenerativeAI
-from langchain.chains import ConversationChain
+# Note: ConversationChain not available in langchain 1.2.0 - using LLM directly
+# from langchain.chains import ConversationChain
 
 from memory import MemoryManager
-from knowledge import VedicKnowledgeBase
+# Note: knowledge module not available - making optional
+try:
+    from knowledge import VedicKnowledgeBase
+except ImportError:
+    VedicKnowledgeBase = None
 from agent.prompts import AstrologicalPrompts
 from .dual_retrieval import DualRetrieval
 from config import Config
@@ -36,9 +42,14 @@ class HybridManager:
             chroma_persist_dir=chroma_persist_dir
         )
         
-        self.knowledge_base = VedicKnowledgeBase(
-            persist_directory=chroma_persist_dir
-        )
+        # Initialize knowledge base if available
+        if VedicKnowledgeBase is not None:
+            self.knowledge_base = VedicKnowledgeBase(
+                persist_directory=chroma_persist_dir
+            )
+        else:
+            self.knowledge_base = None
+            logger.warning("VedicKnowledgeBase not available - running in memory-only mode")
         
         self.dual_retrieval = DualRetrieval(
             memory_manager=self.memory_manager,
@@ -55,8 +66,8 @@ class HybridManager:
         # Prompts
         self.prompts = AstrologicalPrompts()
         
-        # Session memories for conversation continuity
-        self.session_memories: Dict[str, ConversationSummaryBufferMemory] = {}
+        # Session memories for conversation continuity (simplified - no memory buffer)
+        self.session_memories: Dict[str, Any] = {}
         
         # Initialize knowledge base if needed
         self._ensure_knowledge_base_ready(textbook_path)
@@ -119,16 +130,12 @@ class HybridManager:
             )
             
             # Step 4: Generate response using LangChain + Gemini
-            session_memory = self._get_session_memory(user_id, session_id)
-            
-            conversation_chain = ConversationChain(
-                llm=self.llm,
-                memory=session_memory,
-                verbose=False
-            )
-            
-            # Generate response
-            response = conversation_chain.predict(input=enhanced_prompt)
+            # Note: Using LLM directly since ConversationChain not available in langchain 1.2.0
+            response = self.llm.invoke(enhanced_prompt)
+            if hasattr(response, 'content'):
+                response = response.content
+            else:
+                response = str(response)
             
             # Step 5: Prepare comprehensive metadata
             metadata = {
@@ -262,18 +269,14 @@ class HybridManager:
         except Exception as e:
             logger.error(f"Error storing user interaction: {e}")
     
-    def _get_session_memory(self, user_id: str, session_id: Optional[str]) -> ConversationSummaryBufferMemory:
+    def _get_session_memory(self, user_id: str, session_id: Optional[str]) -> None:
         """Get or create session memory for conversation continuity"""
+        # Simplified: ConversationSummaryBufferMemory not available in current langchain
+        # Using ConversationChain without memory buffer
         key = f"{user_id}_{session_id or 'default'}"
-        
         if key not in self.session_memories:
-            self.session_memories[key] = ConversationSummaryBufferMemory(
-                llm=self.llm,
-                max_token_limit=1000,
-                return_messages=True
-            )
-        
-        return self.session_memories[key]
+            self.session_memories[key] = None  # Placeholder
+        return None
     
     def _create_vedic_prompt(
         self, 

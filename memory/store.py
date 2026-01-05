@@ -1,230 +1,219 @@
-import logging
+from __future__ import annotations
+
 import json
-from typing import List, Optional, Dict, Any, Tuple
+import logging
 from datetime import datetime
+from typing import Dict, List, Optional
+
 import chromadb
 from chromadb.config import Settings
-from config import Config
-from .models import MemoryNote, MemorySearchResult, MemoryConnection
+
+from .config import CONFIG
+from .models import MemoryNote, MemorySearchResult, NoteLinks, NoteMetadata
 
 logger = logging.getLogger(__name__)
 
 
 class ChromaVectorStore:
-    """ChromaDB-based vector store for persistent memory storage"""
-    
-    def __init__(self, persist_directory: Optional[str] = None, collection_name: Optional[str] = None):
-        self.persist_directory = persist_directory or Config.CHROMA_PERSIST_DIRECTORY
-        self.collection_name = collection_name or Config.CHROMA_MEMORY_COLLECTION
-        
-        # Initialize ChromaDB client with persistence
-        self.client = chromadb.PersistentClient(
-            path=self.persist_directory,
-            settings=Settings(anonymized_telemetry=False)
-        )
-        
-        # Get or create collection
+    """Chroma-backed vector store with persistence or ephemeral mode."""
+
+    def __init__(
+        self,
+        persist_directory: Optional[str] = None,
+        collection_name: Optional[str] = None,
+        ephemeral: bool = False,
+    ):
+        self.persist_directory = str(persist_directory or CONFIG.chroma_persist_directory)
+        self.collection_name = collection_name or CONFIG.chroma_collection
+        self.client = self._build_client(ephemeral)
         self.collection = self._get_or_create_collection()
-        
+
+    def _build_client(self, ephemeral: bool):
+        settings = Settings(anonymized_telemetry=False)
+        if ephemeral:
+            return chromadb.EphemeralClient(settings=settings)
+        return chromadb.PersistentClient(path=self.persist_directory, settings=settings)
+
     def _get_or_create_collection(self):
-        """Get existing collection or create new one"""
         try:
-            collection = self.client.get_collection(name=self.collection_name)
-            logger.info(f"Retrieved existing collection: {self.collection_name}")
+            return self.client.get_collection(name=self.collection_name)
         except Exception:
-            collection = self.client.create_collection(
-                name=self.collection_name,
-                metadata={"description": "Astrological agent memory storage"}
+            return self.client.create_collection(
+                name=self.collection_name, 
+                metadata={"hnsw:space": "cosine", "description": "A-MEM memories"}
             )
-            logger.info(f"Created new collection: {self.collection_name}")
-        
-        return collection
-    
+
     def store_memory(self, memory_note: MemoryNote) -> bool:
-        """Store a memory note in the vector database"""
-        try:
-            # Prepare metadata for ChromaDB (must be strings, numbers, or booleans)
-            chroma_metadata = self._prepare_chroma_metadata(memory_note)
-            
-            # Store in ChromaDB
-            self.collection.add(
-                ids=[memory_note.id],
-                embeddings=[memory_note.embedding],
-                documents=[memory_note.content],
-                metadatas=[chroma_metadata]
-            )
-            
-            logger.info(f"Stored memory {memory_note.id} for user {memory_note.user_id}")
-            return True
-            
-        except Exception as e:
-            logger.error(f"Error storing memory {memory_note.id}: {e}")
+        if memory_note.embedding is None:
+            logger.error("Cannot store memory without embedding: %s", memory_note.note_id)
             return False
-    
+        metadata = self._prepare_chroma_metadata(memory_note)
+        self.collection.add(
+            ids=[memory_note.note_id],
+            embeddings=[memory_note.embedding],
+            documents=[memory_note.content],
+            metadatas=[metadata],
+        )
+        return True
+
     def retrieve_memories(
-        self, 
-        query_embedding: List[float], 
+        self,
+        query_embedding: List[float],
         user_id: str,
-        limit: int = None,
-        similarity_threshold: float = None
+        limit: Optional[int] = None,
+        similarity_threshold: Optional[float] = None,
     ) -> List[MemorySearchResult]:
-        """Retrieve similar memories for a specific user"""
-        try:
-            limit = limit or Config.MAX_MEMORY_RETRIEVAL
-            threshold = similarity_threshold or Config.SIMILARITY_THRESHOLD
-            
-            # Query ChromaDB with user filter
-            results = self.collection.query(
-                query_embeddings=[query_embedding],
-                n_results=limit * 2,  # Get more results to filter by user and threshold
-                where={"user_id": user_id}
-            )
-            
-            # Convert results to MemorySearchResult objects
-            search_results = []
-            
-            if results["ids"] and results["ids"][0]:
-                for i, memory_id in enumerate(results["ids"][0]):
-                    distance = results["distances"][0][i]
-                    similarity = 1.0 - distance  # Convert distance to similarity
-                    
-                    if similarity >= threshold:
-                        # Reconstruct memory note from stored data
-                        memory_note = self._reconstruct_memory_note(
-                            memory_id=memory_id,
-                            document=results["documents"][0][i],
-                            metadata=results["metadatas"][0][i]
-                        )
-                        
-                        search_result = MemorySearchResult(
-                            memory=memory_note,
-                            similarity_score=similarity,
-                            retrieval_reason=f"Semantic similarity: {similarity:.3f}"
-                        )
-                        search_results.append(search_result)
-                        
-                        if len(search_results) >= limit:
-                            break
-            
-            logger.info(f"Retrieved {len(search_results)} memories for user {user_id}")
-            return search_results
-            
-        except Exception as e:
-            logger.error(f"Error retrieving memories for user {user_id}: {e}")
-            return []
-    
+        limit_val = limit or CONFIG.max_memory_retrieval
+        threshold = similarity_threshold or CONFIG.similarity_threshold
+        results = self.collection.query(
+            query_embeddings=[query_embedding],
+            n_results=limit_val * 2,
+            where={"user_id": user_id},
+            include=["embeddings", "documents", "metadatas", "distances"],
+        )
+        return self._build_results(results, limit_val, threshold)
+
     def get_memory_by_id(self, memory_id: str) -> Optional[MemoryNote]:
-        """Retrieve a specific memory by ID"""
-        try:
-            results = self.collection.get(ids=[memory_id])
-            
-            if results["ids"]:
-                return self._reconstruct_memory_note(
-                    memory_id=memory_id,
-                    document=results["documents"][0],
-                    metadata=results["metadatas"][0]
-                )
+        results = self.collection.get(ids=[memory_id], include=["embeddings", "documents", "metadatas"])
+        if not results.get("ids"):
             return None
+        
+        embeddings = results.get("embeddings")
+        embedding = embeddings[0] if embeddings is not None and len(embeddings) > 0 else None
+        
+        if embedding is not None:
+            if hasattr(embedding, "tolist"):
+                embedding = embedding.tolist()
+            else:
+                embedding = [float(val) for val in embedding]
             
-        except Exception as e:
-            logger.error(f"Error retrieving memory {memory_id}: {e}")
-            return None
-    
+        return self._reconstruct_memory_note(
+            memory_id=memory_id,
+            document=results["documents"][0],
+            metadata=results["metadatas"][0],
+            embedding=embedding,
+        )
+
     def update_memory(self, memory_note: MemoryNote) -> bool:
-        """Update an existing memory note"""
-        try:
-            chroma_metadata = self._prepare_chroma_metadata(memory_note)
+        metadata = self._prepare_chroma_metadata(memory_note)
+        kwargs = {
+            "ids": [memory_note.note_id],
+            "documents": [memory_note.content],
+            "metadatas": [metadata],
+        }
+        if memory_note.embedding is not None:
+            kwargs["embeddings"] = [memory_note.embedding]
             
-            self.collection.update(
-                ids=[memory_note.id],
-                embeddings=[memory_note.embedding],
-                documents=[memory_note.content],
-                metadatas=[chroma_metadata]
-            )
-            
-            logger.info(f"Updated memory {memory_note.id}")
-            return True
-            
-        except Exception as e:
-            logger.error(f"Error updating memory {memory_note.id}: {e}")
-            return False
-    
+        self.collection.update(**kwargs)
+        return True
+
     def delete_memory(self, memory_id: str) -> bool:
-        """Delete a memory by ID"""
-        try:
-            self.collection.delete(ids=[memory_id])
-            logger.info(f"Deleted memory {memory_id}")
-            return True
-            
-        except Exception as e:
-            logger.error(f"Error deleting memory {memory_id}: {e}")
-            return False
-    
+        self.collection.delete(ids=[memory_id])
+        return True
+
     def get_user_memory_count(self, user_id: str) -> int:
-        """Get total number of memories for a user"""
-        try:
-            results = self.collection.get(where={"user_id": user_id})
-            return len(results["ids"]) if results["ids"] else 0
-        except Exception as e:
-            logger.error(f"Error getting memory count for user {user_id}: {e}")
-            return 0
-    
-    def _prepare_chroma_metadata(self, memory_note: MemoryNote) -> Dict[str, Any]:
-        """Prepare metadata for ChromaDB storage (strings, numbers, booleans only)"""
-        # Convert complex objects to JSON strings for storage
-        metadata = {
+        results = self.collection.get(where={"user_id": user_id})
+        ids = results.get("ids") or []
+        return len(ids)
+
+    def _build_results(self, results: Dict, limit: int, threshold: float) -> List[MemorySearchResult]:
+        search_results: List[MemorySearchResult] = []
+        ids = (results.get("ids") or [[]])[0]
+        docs = (results.get("documents") or [[]])[0]
+        metas = (results.get("metadatas") or [[]])[0]
+        distances = (results.get("distances") or [[]])[0]
+        
+        # Results from collection.query have embeddings nested: [ [emb1, emb2, ...] ]
+        all_embeddings = results.get("embeddings") or []
+        embeddings = all_embeddings[0] if all_embeddings and len(all_embeddings) > 0 else [None] * len(ids)
+
+        for memory_id, document, metadata, distance, embedding in zip(ids, docs, metas, distances, embeddings):
+            similarity = 1.0 - float(distance)
+            if similarity < threshold:
+                continue
+            
+            if embedding is not None:
+                if hasattr(embedding, "tolist"):
+                    embedding = embedding.tolist()
+                else:
+                    embedding = [float(v) for v in embedding]
+
+            memory = self._reconstruct_memory_note(memory_id, document, metadata, embedding=embedding)
+            search_results.append(
+                MemorySearchResult(
+                    memory=memory,
+                    similarity_score=similarity,
+                    retrieval_reason=f"semantic::{similarity:.3f}",
+                )
+            )
+            if len(search_results) >= limit:
+                break
+        return search_results
+
+    @staticmethod
+    def _prepare_chroma_metadata(memory_note: MemoryNote) -> Dict[str, object]:
+        return {
             "user_id": memory_note.user_id,
+            "note_type": memory_note.note_type,
             "timestamp": memory_note.timestamp.isoformat(),
             "tags": json.dumps(memory_note.metadata.tags),
             "keywords": json.dumps(memory_note.metadata.keywords),
-            "contextual_summary": memory_note.metadata.contextual_summary,
-            "astrological_focus": memory_note.metadata.astrological_focus or "",
+            "context": memory_note.metadata.context,
+            "domain": memory_note.metadata.domain,
             "user_intent": memory_note.metadata.user_intent or "",
             "emotional_tone": memory_note.metadata.emotional_tone or "",
-            "connection_count": memory_note.connection_count,
-            "connected_memory_ids": json.dumps(memory_note.connected_memory_ids),
+            "source": memory_note.metadata.source or "",
+            "linked_note_ids": json.dumps(memory_note.links.linked_note_ids),
+            "similarity_scores": json.dumps(memory_note.links.similarity_scores),
+            "link_reasons": json.dumps(memory_note.links.link_reasons),
+            "version": memory_note.version,
             "last_accessed": memory_note.last_accessed.isoformat(),
             "access_count": memory_note.access_count,
-            "importance_score": memory_note.importance_score
+            "importance_score": memory_note.importance_score,
+            "user_marked_important": memory_note.user_marked_important,
+            "connected_memory_ids": json.dumps(memory_note.connected_memory_ids),
+            "connection_count": memory_note.connection_count,
         }
-        
-        return metadata
-    
+
+    @staticmethod
     def _reconstruct_memory_note(
-        self, 
         memory_id: str, 
         document: str, 
-        metadata: Dict[str, Any]
+        metadata: Dict[str, object], 
+        embedding: Optional[List[float]] = None
     ) -> MemoryNote:
-        """Reconstruct a MemoryNote object from ChromaDB data"""
-        from .models import MemoryMetadata
-        
-        # Parse JSON fields back to Python objects
-        tags = json.loads(metadata.get("tags", "[]"))
-        keywords = json.loads(metadata.get("keywords", "[]"))
-        connected_memory_ids = json.loads(metadata.get("connected_memory_ids", "[]"))
-        
-        # Create metadata object
-        memory_metadata = MemoryMetadata(
+        tags = json.loads(str(metadata.get("tags", "[]")))
+        keywords = json.loads(str(metadata.get("keywords", "[]")))
+        links = NoteLinks(
+            linked_note_ids=json.loads(str(metadata.get("linked_note_ids", "[]"))),
+            similarity_scores=json.loads(str(metadata.get("similarity_scores", "{}"))),
+            link_reasons=json.loads(str(metadata.get("link_reasons", "{}"))),
+        )
+        note_metadata = NoteMetadata(
             tags=tags,
             keywords=keywords,
-            contextual_summary=metadata.get("contextual_summary", ""),
-            astrological_focus=metadata.get("astrological_focus") or None,
-            user_intent=metadata.get("user_intent") or None,
-            emotional_tone=metadata.get("emotional_tone") or None
+            context=str(metadata.get("context", "")),
+            domain=str(metadata.get("domain", CONFIG.domain)),
+            user_intent=str(metadata.get("user_intent", "")) or None,
+            emotional_tone=str(metadata.get("emotional_tone", "")) or None,
+            source=str(metadata.get("source", "")) or None,
         )
-        
-        # Create and return memory note
+        timestamp_str = str(metadata.get("timestamp", datetime.utcnow().isoformat()))
+        last_accessed_str = str(metadata.get("last_accessed", timestamp_str))
         return MemoryNote(
-            id=memory_id,
-            user_id=metadata["user_id"],
+            note_id=memory_id,
+            user_id=str(metadata.get("user_id")),
             content=document,
-            timestamp=datetime.fromisoformat(metadata["timestamp"]),
-            metadata=memory_metadata,
-            connection_count=metadata.get("connection_count", 0),
-            connected_memory_ids=connected_memory_ids,
-            last_accessed=datetime.fromisoformat(metadata.get("last_accessed", 
-                                                              datetime.utcnow().isoformat())),
-            access_count=metadata.get("access_count", 0),
-            importance_score=metadata.get("importance_score", 1.0)
-        ) 
+            note_type=str(metadata.get("note_type", "conversation")),
+            timestamp=datetime.fromisoformat(timestamp_str),
+            metadata=note_metadata,
+            embedding=embedding,
+            links=links,
+            version=int(metadata.get("version", 1)),
+            access_count=int(metadata.get("access_count", 0)),
+            last_accessed=datetime.fromisoformat(last_accessed_str),
+            importance_score=float(metadata.get("importance_score", CONFIG.default_importance)),
+            user_marked_important=bool(metadata.get("user_marked_important", False)),
+            connected_memory_ids=json.loads(str(metadata.get("connected_memory_ids", "[]"))),
+            connection_count=int(metadata.get("connection_count", 0)),
+        )

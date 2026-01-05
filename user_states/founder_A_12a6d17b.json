@@ -1,0 +1,15 @@
+{
+  "user_id": "founder_A_12a6d17b",
+  "constraints": [
+    "on-premise only",
+    "no cloud",
+    "no external funding",
+    "enterprise customers only"
+  ],
+  "preferences": [
+    "consumer mobile app",
+    "cloud-based analytics"
+  ],
+  "identifiers": {},
+  "profile_facts": {}
+}

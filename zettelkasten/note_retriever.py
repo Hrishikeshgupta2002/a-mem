@@ -304,15 +304,8 @@ class NoteRetriever:
             "tags": json.dumps(note.metadata.tags),
             "keywords": json.dumps(note.metadata.keywords),
             "context": note.metadata.context,
-            "astrological_topics": json.dumps(note.metadata.astrological_topics),
-            "sanskrit_terms": json.dumps(note.metadata.sanskrit_terms),
-            "birth_chart_elements": json.dumps(note.metadata.birth_chart_elements),
-            "question_type": note.metadata.question_type or "",
             "user_intent": note.metadata.user_intent or "",
             "emotional_tone": note.metadata.emotional_tone or "",
-            "insight_level": note.metadata.insight_level,
-            "has_remedies": note.metadata.has_remedies,
-            "references_past": note.metadata.references_past,
             "embedding_model": note.embedding_model,
             "linked_note_ids": json.dumps(note.links.linked_note_ids),
             "similarity_scores": json.dumps(note.links.similarity_scores),
@@ -340,9 +333,6 @@ class NoteRetriever:
         # Parse JSON fields
         tags = json.loads(metadata.get("tags", "[]"))
         keywords = json.loads(metadata.get("keywords", "[]"))
-        astrological_topics = json.loads(metadata.get("astrological_topics", "[]"))
-        sanskrit_terms = json.loads(metadata.get("sanskrit_terms", "[]"))
-        birth_chart_elements = json.loads(metadata.get("birth_chart_elements", "[]"))
         linked_note_ids = json.loads(metadata.get("linked_note_ids", "[]"))
         similarity_scores = json.loads(metadata.get("similarity_scores", "{}"))
         link_reasons = json.loads(metadata.get("link_reasons", "{}"))
@@ -352,15 +342,8 @@ class NoteRetriever:
             tags=tags,
             keywords=keywords,
             context=metadata.get("context", ""),
-            astrological_topics=astrological_topics,
-            sanskrit_terms=sanskrit_terms,
-            birth_chart_elements=birth_chart_elements,
-            question_type=metadata.get("question_type") or None,
             user_intent=metadata.get("user_intent") or None,
-            emotional_tone=metadata.get("emotional_tone") or None,
-            insight_level=metadata.get("insight_level", "basic"),
-            has_remedies=metadata.get("has_remedies", False),
-            references_past=metadata.get("references_past", False)
+            emotional_tone=metadata.get("emotional_tone") or None
         )
         
         # Reconstruct links

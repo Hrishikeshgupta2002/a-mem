@@ -3,7 +3,12 @@ from typing import List, Optional, Dict, Any, Tuple
 from dataclasses import dataclass
 
 from memory import MemoryManager, MemorySearchResult
-from knowledge import VedicKnowledgeBase, KnowledgeSearchResult
+# Note: knowledge module not available - making optional
+try:
+    from knowledge import VedicKnowledgeBase, KnowledgeSearchResult
+except ImportError:
+    VedicKnowledgeBase = None
+    KnowledgeSearchResult = None
 from config import Config
 
 logger = logging.getLogger(__name__)
@@ -12,7 +17,7 @@ logger = logging.getLogger(__name__)
 @dataclass
 class DualSearchResult:
     """Combined result from both knowledge base and memory search"""
-    knowledge_results: List[KnowledgeSearchResult]
+    knowledge_results: List[Any]  # List[KnowledgeSearchResult] if knowledge module available
     memory_results: List[MemorySearchResult]
     combined_context: str
     search_strategy: str
@@ -27,12 +32,12 @@ class DualRetrieval:
     def __init__(
         self,
         memory_manager: MemoryManager,
-        knowledge_base: VedicKnowledgeBase
+        knowledge_base: Optional[Any] = None  # VedicKnowledgeBase if available
     ):
         self.memory_manager = memory_manager
         self.knowledge_base = knowledge_base
         
-        logger.info("DualRetrieval system initialized")
+        logger.info("DualRetrieval system initialized" + (" (memory-only)" if knowledge_base is None else ""))
     
     def search(
         self,

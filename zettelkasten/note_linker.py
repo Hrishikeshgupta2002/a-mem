@@ -196,20 +196,24 @@ class NoteLinker:
         if common_tags:
             return f"shared_tags: {', '.join(list(common_tags)[:2])}"
         
-        # Check for overlapping astrological topics
-        common_topics = set(note1.metadata.astrological_topics) & set(note2.metadata.astrological_topics)
-        if common_topics:
-            return f"astrological_topics: {', '.join(list(common_topics)[:2])}"
         
-        # Check for overlapping Sanskrit terms
-        common_sanskrit = set(note1.metadata.sanskrit_terms) & set(note2.metadata.sanskrit_terms)
-        if common_sanskrit:
-            return f"sanskrit_terms: {', '.join(list(common_sanskrit)[:2])}"
+        # Check for overlapping astrological topics (Safe access)
+        if hasattr(note1.metadata, 'astrological_topics') and hasattr(note2.metadata, 'astrological_topics'):
+             common_topics = set(note1.metadata.astrological_topics) & set(note2.metadata.astrological_topics)
+             if common_topics:
+                 return f"astrological_topics: {', '.join(list(common_topics)[:2])}"
         
-        # Check for overlapping chart elements
-        common_elements = set(note1.metadata.birth_chart_elements) & set(note2.metadata.birth_chart_elements)
-        if common_elements:
-            return f"chart_elements: {', '.join(list(common_elements)[:2])}"
+        # Check for overlapping Sanskrit terms (Safe access)
+        if hasattr(note1.metadata, 'sanskrit_terms') and hasattr(note2.metadata, 'sanskrit_terms'):
+            common_sanskrit = set(note1.metadata.sanskrit_terms) & set(note2.metadata.sanskrit_terms)
+            if common_sanskrit:
+                return f"sanskrit_terms: {', '.join(list(common_sanskrit)[:2])}"
+        
+        # Check for overlapping chart elements (Safe access)
+        if hasattr(note1.metadata, 'birth_chart_elements') and hasattr(note2.metadata, 'birth_chart_elements'):
+            common_elements = set(note1.metadata.birth_chart_elements) & set(note2.metadata.birth_chart_elements)
+            if common_elements:
+                return f"chart_elements: {', '.join(list(common_elements)[:2])}"
         
         # Check note type relationships
         if note1.note_type == "question" and note2.note_type == "response":

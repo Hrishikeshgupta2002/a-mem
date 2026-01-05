@@ -1,8 +1,9 @@
 import logging
 import json
 from typing import List, Optional, Dict, Any
-import google.generativeai as genai
+from langchain_ollama import ChatOllama
 from datetime import datetime
+import re
 
 from schemas.memory_note import MemoryNote, NoteMetadata, NoteLinks
 from schemas.user_input import UserProfile, UserQuestion
@@ -15,18 +16,20 @@ logger = logging.getLogger(__name__)
 class MemoryCreator:
     """
     Creates atomic memory notes following Zettelkasten principles.
-    Uses Gemini 2.5 Flash for metadata generation and text-embedding-004 for vectors.
+    Uses Ollama for metadata generation and text-embedding-004 for vectors.
     """
     
-    def __init__(self, google_api_key: Optional[str] = None):
-        # Initialize Gemini for metadata generation
-        genai.configure(api_key=google_api_key or Config.GOOGLE_API_KEY)
-        self.llm = genai.GenerativeModel(Config.GEMINI_MODEL)
+    def __init__(self):
+        # Initialize Ollama for metadata generation
+        self.llm = ChatOllama(
+            model=Config.GEMINI_MODEL, # Maps to gpt-oss-120b-cloud
+            temperature=0.3
+        )
         
         # Initialize embedding service
-        self.embedding_service = EmbeddingService(api_key=google_api_key)
+        self.embedding_service = EmbeddingService(google_api_key=None)
         
-        logger.info("MemoryCreator initialized with Gemini 2.5 Flash and text-embedding-004")
+        logger.info(f"MemoryCreator initialized with Ollama ({Config.GEMINI_MODEL})")
     
     def create_profile_note(self, user_profile: UserProfile) -> MemoryNote:
         """Create the initial profile note for a new user"""
@@ -172,25 +175,25 @@ class MemoryCreator:
             f"Tags: {', '.join(note.metadata.tags)}"
         ]
         
-        if note.metadata.astrological_topics:
-            components.append(f"Astrology: {', '.join(note.metadata.astrological_topics)}")
-        
-        if note.metadata.sanskrit_terms:
-            components.append(f"Sanskrit: {', '.join(note.metadata.sanskrit_terms)}")
-            
-        if note.metadata.birth_chart_elements:
-            components.append(f"Chart Elements: {', '.join(note.metadata.birth_chart_elements)}")
-        
         return " | ".join(components)
     
     def _generate_profile_metadata(self, user_profile: UserProfile) -> NoteMetadata:
         """Generate metadata for a user profile note"""
         try:
             prompt = self._create_profile_metadata_prompt(user_profile)
-            response = self.llm.generate_content(prompt)
+            response = self.llm.invoke(prompt)
             
-            # Parse JSON response
-            metadata_dict = json.loads(response.text.strip())
+            # Parse JSON response with robust extraction
+            response_text = response.content.strip()
+            
+            # Clean response - extract JSON if wrapped in other text
+            json_match = re.search(r'\{.*\}', response_text, re.DOTALL)
+            if json_match:
+                json_str = json_match.group()
+            else:
+                json_str = response_text
+            
+            metadata_dict = json.loads(json_str)
             
             return NoteMetadata(**metadata_dict)
             
@@ -199,20 +202,27 @@ class MemoryCreator:
             # Fallback basic metadata
             return NoteMetadata(
                 tags=["profile", "birth_details"],
-                keywords=["birth", "profile", user_profile.birth_details.place_of_birth.lower()],
+                keywords=["birth", "profile", user_profile.name.lower()],
                 context=f"Initial profile for {user_profile.name}",
-                astrological_topics=["birth_chart"],
-                insight_level="basic"
             )
     
     def _generate_question_metadata(self, user_question: UserQuestion) -> NoteMetadata:
         """Generate metadata for a user question note"""
         try:
             prompt = self._create_question_metadata_prompt(user_question)
-            response = self.llm.generate_content(prompt)
+            response = self.llm.invoke(prompt)
             
-            # Parse JSON response
-            metadata_dict = json.loads(response.text.strip())
+            # Parse JSON response with robust extraction
+            response_text = response.content.strip()
+            
+            # Clean response - extract JSON if wrapped in other text
+            json_match = re.search(r'\{.*\}', response_text, re.DOTALL)
+            if json_match:
+                json_str = json_match.group()
+            else:
+                json_str = response_text
+            
+            metadata_dict = json.loads(json_str)
             
             return NoteMetadata(**metadata_dict)
             
@@ -237,10 +247,19 @@ class MemoryCreator:
             prompt = self._create_response_metadata_prompt(
                 response_content, original_question, context_used
             )
-            response = self.llm.generate_content(prompt)
+            response = self.llm.invoke(prompt)
             
-            # Parse JSON response
-            metadata_dict = json.loads(response.text.strip())
+            # Parse JSON response with robust extraction
+            response_text = response.content.strip()
+            
+            # Clean response - extract JSON if wrapped in other text
+            json_match = re.search(r'\{.*\}', response_text, re.DOTALL)
+            if json_match:
+                json_str = json_match.group()
+            else:
+                json_str = response_text
+            
+            metadata_dict = json.loads(json_str)
             
             return NoteMetadata(**metadata_dict)
             
@@ -258,10 +277,19 @@ class MemoryCreator:
         """Generate metadata for an insight note"""
         try:
             prompt = self._create_insight_metadata_prompt(insight_content)
-            response = self.llm.generate_content(prompt)
+            response = self.llm.invoke(prompt)
             
-            # Parse JSON response
-            metadata_dict = json.loads(response.text.strip())
+            # Parse JSON response with robust extraction
+            response_text = response.content.strip()
+            
+            # Clean response - extract JSON if wrapped in other text
+            json_match = re.search(r'\{.*\}', response_text, re.DOTALL)
+            if json_match:
+                json_str = json_match.group()
+            else:
+                json_str = response_text
+            
+            metadata_dict = json.loads(json_str)
             
             return NoteMetadata(**metadata_dict)
             
@@ -278,30 +306,24 @@ class MemoryCreator:
     def _create_profile_metadata_prompt(self, user_profile: UserProfile) -> str:
         """Create prompt for generating profile metadata"""
         return f"""
-You are an expert Vedic astrology assistant analyzing a user's birth profile.
+You are an expert personal memory assistant analyzing a user's profile.
 
 User Profile: {user_profile.get_profile_summary()}
 
 Extract metadata in JSON format:
 
 {{
-    "tags": [list of 3-5 categorical tags like "profile", "birth_details", "new_user"],
+    "tags": [list of 3-5 categorical tags like "profile", "user_info", "new_user"],
     "keywords": [list of 5-7 key terms from the profile],
     "context": "Brief 1-2 sentence summary of this profile note",
-    "astrological_topics": [list of relevant Vedic astrology concepts like "birth_chart", "natal_analysis"],
-    "sanskrit_terms": [any relevant Sanskrit terms],
-    "birth_chart_elements": [elements that can be derived like "ascendant", "moon_sign", etc],
     "question_type": null,
     "user_intent": "profile_creation",
     "emotional_tone": "neutral",
-    "insight_level": "basic",
-    "has_remedies": false,
-    "references_past": false
+    "insight_level": "basic"
 }}
 
 Guidelines:
-- Focus on astrological significance of birth details
-- Include birth location and time context
+- Focus on key personal details
 - Keep it atomic and focused
 - Return only valid JSON
 """
@@ -309,7 +331,7 @@ Guidelines:
     def _create_question_metadata_prompt(self, user_question: UserQuestion) -> str:
         """Create prompt for generating question metadata"""
         return f"""
-You are an expert Vedic astrology assistant analyzing a user's question.
+You are an expert personal memory assistant analyzing a user's question.
 
 User Question: "{user_question.content}"
 
@@ -319,20 +341,14 @@ Extract metadata in JSON format:
     "tags": [list of 3-5 categorical tags relevant to the question],
     "keywords": [list of 5-7 key terms and concepts],
     "context": "Brief 1-2 sentence summary of what this question is about",
-    "astrological_topics": [list of Vedic astrology concepts mentioned or implied],
-    "sanskrit_terms": [any Sanskrit astrological terms mentioned],
-    "birth_chart_elements": [any chart elements like planets, houses, signs mentioned],
     "question_type": "classification of question type",
     "user_intent": "detected user intention",
     "emotional_tone": "emotional context of the question",
-    "insight_level": "basic",
-    "has_remedies": false,
-    "references_past": false
+    "insight_level": "basic"
 }}
 
 Guidelines:
-- Identify Vedic astrology concepts
-- Detect question categories (birth chart, timing, remedies, etc.)
+- Detect question categories
 - Note emotional context
 - Keep atomic and focused
 - Return only valid JSON
@@ -340,13 +356,13 @@ Guidelines:
 
     def _create_response_metadata_prompt(
         self, 
-        response_content: str,
+        response_content: str, 
         original_question: str, 
         context_used: str
     ) -> str:
         """Create prompt for generating response metadata"""
         return f"""
-You are an expert Vedic astrology assistant analyzing an astrological response.
+You are an expert personal memory assistant analyzing a response.
 
 Original Question: "{original_question}"
 Response Given: "{response_content[:500]}..."
@@ -356,22 +372,16 @@ Extract metadata in JSON format:
 
 {{
     "tags": [list of 3-5 categorical tags describing the response],
-    "keywords": [list of 5-7 key astrological terms and concepts],
+    "keywords": [list of 5-7 key terms and concepts],
     "context": "Brief 1-2 sentence summary of the guidance provided",
-    "astrological_topics": [list of Vedic astrology concepts covered],
-    "sanskrit_terms": [Sanskrit astrological terms used],
-    "birth_chart_elements": [chart elements discussed like planets, houses, signs],
     "question_type": "type of question this responds to",
     "user_intent": "what the user was seeking",
     "emotional_tone": "tone of the response",
-    "insight_level": "depth of insight provided (basic/intermediate/advanced)",
-    "has_remedies": boolean if remedies were suggested,
-    "references_past": boolean if past consultations were referenced
+    "insight_level": "depth of insight provided (basic/intermediate/advanced)"
 }}
 
 Guidelines:
-- Focus on astrological guidance provided
-- Identify remedies or practical advice
+- Focus on guidance provided
 - Note depth and complexity of response
 - Keep atomic and focused
 - Return only valid JSON
@@ -380,7 +390,7 @@ Guidelines:
     def _create_insight_metadata_prompt(self, insight_content: str) -> str:
         """Create prompt for generating insight metadata"""
         return f"""
-You are an expert Vedic astrology assistant analyzing a synthesized insight.
+You are an expert personal memory assistant analyzing a synthesized insight.
 
 Insight: "{insight_content}"
 
@@ -390,21 +400,15 @@ Extract metadata in JSON format:
     "tags": [list of 3-5 categorical tags including "insight", "synthesis"],
     "keywords": [list of 5-7 key concepts and connections],
     "context": "Brief 1-2 sentence summary of this insight",
-    "astrological_topics": [list of Vedic astrology concepts synthesized],
-    "sanskrit_terms": [Sanskrit terms relevant to the insight],
-    "birth_chart_elements": [chart elements if relevant],
     "question_type": "insight_synthesis",
     "user_intent": "deeper_understanding",
     "emotional_tone": "wise",
-    "insight_level": "advanced",
-    "has_remedies": boolean if remedies are included,
-    "references_past": true
+    "insight_level": "advanced"
 }}
 
 Guidelines:
 - Emphasize synthesis and connections
 - Mark as advanced insight level
-- Focus on deeper astrological understanding
 - Keep atomic and focused
 - Return only valid JSON
 """ 
